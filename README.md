@@ -74,6 +74,16 @@ The configurable global shortcut requires **Accessibility** permission. Open **S
 
 ## Install
 
+### Install with Homebrew
+
+```bash
+brew install --cask wiggly-sheets/tap/fluor
+```
+
+Homebrew verifies the download checksum for you, and `brew upgrade --cask fluor` updates it later.
+
+### Install manually
+
 Download the latest disk image from [GitHub Releases](https://github.com/wiggly-sheets/fluor/releases/latest): `Fluor-<version>-arm64.dmg` for Apple silicon or `Fluor-<version>-x86_64.dmg` for Intel. Open it and drag Fluor to Applications. Each release also publishes `checksums.txt`, so you can check a download with `shasum -a 256 -c checksums.txt`. The current community build is ad-hoc signed rather than notarized, so on first launch you may need to Control-click Fluor in Finder and choose **Open**.
 
 ## Build and install from source
@@ -120,6 +130,12 @@ make release-notes VERSION=2.8.0  # preview the changelog section
 The release publishes one disk image per architecture, `release/Fluor-<version>-arm64.dmg` and `release/Fluor-<version>-x86_64.dmg`, with one `release/checksums.txt`. The app and the disk images are built with Xcode, because Xcode compiles the storyboards, the xib files, the asset catalog and the app icon, and the app looks its resources up in the main bundle. `make release VERSION=2.8.0` moves `[Unreleased]` to that version, runs the tests, builds and verifies the artifacts, commits the changelog bump and creates the tag locally, then prints the commands that push the commit and the tag.
 
 The release workflow runs the test suite first, so a failing test blocks a release.
+
+## Updating
+
+`brew upgrade --cask fluor` installs the latest release over the old one. A manual install is a
+swap: download the new disk image, drag Fluor to Applications and choose **Replace**. Your rules
+and settings live outside the app, so they survive the update.
 
 ## Open source
 
