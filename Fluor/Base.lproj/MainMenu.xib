@@ -173,20 +173,19 @@
                 <menuItem title="Start Fluor at login" tag="7" id="eWy-d7-62P">
                     <modifierMask key="keyEquivalentModifierMask"/>
                     <connections>
-                        <binding destination="08K-lI-3Rh" name="value" keyPath="self.launchAtLogin" id="heU-8m-SR5"/>
+                        <action selector="toggleLaunchAtLogin:" target="-2" id="W3a-L7-0nch1"/>
                     </connections>
                 </menuItem>
                 <menuItem title="Hide menu bar item" tag="8" id="HID-MB-ITEM">
                     <modifierMask key="keyEquivalentModifierMask"/>
                     <connections>
-                        <binding destination="TM7-Ze-uQz" name="value" keyPath="values.HideMenuBarItem" id="HID-MB-BIND"/>
+                        <action selector="toggleHideMenuBarItem:" target="-2" id="W3a-H8-deIt1"/>
                     </connections>
                 </menuItem>
                 <menuItem title="Disabled" tag="9" id="DqN-qz-yQz">
                     <modifierMask key="keyEquivalentModifierMask"/>
                     <connections>
                         <action selector="toggleApplicationState:" target="-2" id="m0A-bt-3Ee"/>
-                        <binding destination="TM7-Ze-uQz" name="value" keyPath="values.OnLaunchDisabled" id="ckS-JW-GAn"/>
                     </connections>
                 </menuItem>
                 <menuItem isSeparatorItem="YES" id="dNi-gO-s9S"/>

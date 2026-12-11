@@ -4,24 +4,9 @@ import XCTest
 #endif
 
 final class KeyboardModePolicyTests: XCTestCase {
-    func testDisabledApplicationRestoresLaunchModeInsteadOfConfiguredMode() {
-        XCTAssertEqual(
-            KeyboardModePolicy.desiredMode(
-                isDisabled: true,
-                launchMode: .media,
-                switchMethod: .key,
-                appBehavior: .function,
-                defaultMode: .function
-            ),
-            .media
-        )
-    }
-
     func testKeySwitchingUsesDefaultMode() {
         XCTAssertEqual(
             KeyboardModePolicy.desiredMode(
-                isDisabled: false,
-                launchMode: .media,
                 switchMethod: .key,
                 appBehavior: .media,
                 defaultMode: .function
@@ -38,8 +23,6 @@ final class KeyboardModePolicyTests: XCTestCase {
 
     private func desiredMode(behavior: AppBehavior) -> FKeyMode {
         KeyboardModePolicy.desiredMode(
-            isDisabled: false,
-            launchMode: .media,
             switchMethod: .window,
             appBehavior: behavior,
             defaultMode: .function

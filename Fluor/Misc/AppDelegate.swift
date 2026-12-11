@@ -58,11 +58,13 @@ class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         UserNotificationHelper.askUserAtLaunch()
         
 
+        #if DEBUG
         if ProcessInfo.processInfo.environment["FLUOR_DEBUG_OPEN_SETTINGS"] == "1" {
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { [weak self] in
                 self?.statusMenuController.showPreferencesWindow()
             }
         }
+        #endif
         self.loadMainMenu()
     }
 
@@ -74,7 +76,7 @@ class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
     }
 
     func applicationWillTerminate(_ notification: Notification) {
-        statusMenuController.performTerminationCleaning()
+        statusMenuController.behaviorController?.performTerminationCleaning()
         if let activity = ongoingMenuBarActivity {
             ProcessInfo.processInfo.endActivity(activity)
             ongoingMenuBarActivity = nil

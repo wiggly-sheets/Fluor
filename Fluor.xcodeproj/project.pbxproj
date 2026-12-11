@@ -49,6 +49,7 @@
 		3FCD16A71D79793600C57B22 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3FCD16A61D79793600C57B22 /* Assets.xcassets */; };
 		3FCD16AA1D79793600C57B22 /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 3FCD16A81D79793600C57B22 /* MainMenu.xib */; };
 		3FD0AFA623C62CD400DC9533 /* FKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD0AFA523C62CD400DC9533 /* FKeyManager.swift */; };
+		F1ABCD020000000000000001 /* FnKeyPressDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1ABCD010000000000000001 /* FnKeyPressDetector.swift */; };
 		3FD0AFA823C8759A00DC9533 /* AppErrorManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD0AFA723C8759A00DC9533 /* AppErrorManager.swift */; };
 		3FE213291D89A6940023FAC2 /* NotificationHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE213281D89A6940023FAC2 /* NotificationHelpers.swift */; };
 		3FE2A5F51E5650ED0011E544 /* MenuItemsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE2A5F41E5650ED0011E544 /* MenuItemsController.swift */; };
@@ -80,6 +81,10 @@
 		F10C00350000000000000001 /* RuleRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B00080000000000000001 /* RuleRegistry.swift */; };
 		F10C00360000000000000001 /* UserNotificationEnablement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B000A0000000000000001 /* UserNotificationEnablement.swift */; };
 		F10C00370000000000000001 /* FKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD0AFA523C62CD400DC9533 /* FKeyManager.swift */; };
+		F10C00380000000000000001 /* NotificationHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE213281D89A6940023FAC2 /* NotificationHelpers.swift */; };
+		F1ABCD030000000000000001 /* FnKeyPressDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1ABCD010000000000000001 /* FnKeyPressDetector.swift */; };
+		F1ABCD050000000000000001 /* FnKeyPressDetectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1ABCD040000000000000001 /* FnKeyPressDetectorTests.swift */; };
+		F1ABCD070000000000000001 /* NotificationPayloadTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1ABCD060000000000000001 /* NotificationPayloadTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -138,6 +143,7 @@
 		3FCD16A91D79793600C57B22 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
 		3FCD16AB1D79793600C57B22 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		3FD0AFA523C62CD400DC9533 /* FKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FKeyManager.swift; sourceTree = "<group>"; };
+		F1ABCD010000000000000001 /* FnKeyPressDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnKeyPressDetector.swift; sourceTree = "<group>"; };
 		3FD0AFA723C8759A00DC9533 /* AppErrorManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppErrorManager.swift; sourceTree = "<group>"; };
 		3FE213281D89A6940023FAC2 /* NotificationHelpers.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NotificationHelpers.swift; sourceTree = "<group>"; };
 		3FE2A5F41E5650ED0011E544 /* MenuItemsController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MenuItemsController.swift; sourceTree = "<group>"; };
@@ -167,6 +173,8 @@
 		F10C00150000000000000001 /* RuleRegistryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleRegistryTests.swift; sourceTree = "<group>"; };
 		F10C00160000000000000001 /* UserNotificationEnablementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationEnablementTests.swift; sourceTree = "<group>"; };
 		F10C00170000000000000001 /* MenuBarItemHidingModeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarItemHidingModeTests.swift; sourceTree = "<group>"; };
+		F1ABCD040000000000000001 /* FnKeyPressDetectorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnKeyPressDetectorTests.swift; sourceTree = "<group>"; };
+		F1ABCD060000000000000001 /* NotificationPayloadTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPayloadTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -265,6 +273,7 @@
 			isa = PBXGroup;
 			children = (
 				3FD0AFA523C62CD400DC9533 /* FKeyManager.swift */,
+				F1ABCD010000000000000001 /* FnKeyPressDetector.swift */,
 				3F2571F31FDBD43500020194 /* TableViewContentAnimator.swift */,
 				3FCD16A41D79793600C57B22 /* AppDelegate.swift */,
 				3FD0AFA723C8759A00DC9533 /* AppErrorManager.swift */,
@@ -363,6 +372,8 @@
 				F10C00150000000000000001 /* RuleRegistryTests.swift */,
 				F10C00160000000000000001 /* UserNotificationEnablementTests.swift */,
 				F10C00170000000000000001 /* MenuBarItemHidingModeTests.swift */,
+				F1ABCD040000000000000001 /* FnKeyPressDetectorTests.swift */,
+				F1ABCD060000000000000001 /* NotificationPayloadTests.swift */,
 			);
 			path = FluorTests;
 			sourceTree = "<group>";
@@ -524,6 +535,7 @@
 				3F8F93BD1EEAF1EB00FCE91F /* RuleValueTransformer.swift in Sources */,
 				3F5F57582016249E002AF4C1 /* RunningAppWindowController.swift in Sources */,
 				3FD0AFA623C62CD400DC9533 /* FKeyManager.swift in Sources */,
+				F1ABCD020000000000000001 /* FnKeyPressDetector.swift in Sources */,
 				3F8F93BB1EEAC9B900FCE91F /* RuleCellView.swift in Sources */,
 				3F16ECDF23EC459F008BC89A /* ResultExtension.swift in Sources */,
 				3FE213291D89A6940023FAC2 /* NotificationHelpers.swift in Sources */,
@@ -561,6 +573,10 @@
 				F10C00350000000000000001 /* RuleRegistry.swift in Sources */,
 				F10C00360000000000000001 /* UserNotificationEnablement.swift in Sources */,
 				F10C00370000000000000001 /* FKeyManager.swift in Sources */,
+				F10C00380000000000000001 /* NotificationHelpers.swift in Sources */,
+				F1ABCD030000000000000001 /* FnKeyPressDetector.swift in Sources */,
+				F1ABCD050000000000000001 /* FnKeyPressDetectorTests.swift in Sources */,
+				F1ABCD070000000000000001 /* NotificationPayloadTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

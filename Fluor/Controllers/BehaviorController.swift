@@ -39,22 +39,21 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
     @objc dynamic private var isKeySwitchCapable: Bool = false
     private var globalEventManager: Any?
     private var localEventManager: Any?
-    private var fnDownTimestamp: TimeInterval?
-    private var shouldHandleFNKey = false
+    private var fnKeyDetector = FnKeyPressDetector()
 
     private let modeCoordinator = FKeyModeCoordinator()
-    private var currentMode: FKeyMode = .media
+    private(set) var currentMode: FKeyMode = .media
     private var onLaunchKeyboardMode: FKeyMode = .media
     private var pendingMode: FKeyMode?
     private var currentAppID: String = ""
     private var currentAppURL: URL?
     private var currentAppName: String?
     private var switchMethod: SwitchMethod = .window
-    private var applicationIsEnabled = true
+    private(set) var applicationIsEnabled = true
     private var modeRequestGeneration = 0
-    private var isObservingBehaviorChanges = false
-    private var isObservingSwitchMethodChanges = false
-    private var isObservingActiveApplicationChanges = false
+    private var behaviorChangeObserverToken: NSObjectProtocol?
+    private var switchMethodObserverToken: NSObjectProtocol?
+    private var activeApplicationObserverToken: NSObjectProtocol?
     private var didPerformTerminationCleaning = false
     private var isSuspended = false
 
@@ -78,7 +77,7 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
             _ = updateCurrentApplication(currentApp)
         }
 
-        statusMenuController.setStatus(mode: currentMode, applicationIsEnabled: applicationIsEnabled)
+        statusMenuController.refreshStatus()
         if applicationIsEnabled {
             adaptModeForCurrentApp()
         }
@@ -91,7 +90,8 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
 
     func setApplicationIsEnabled(_ enabled: Bool) {
         applicationIsEnabled = enabled
-        statusMenuController.setStatus(mode: currentMode, applicationIsEnabled: enabled)
+        AppManager.default.isDisabled = !enabled
+        statusMenuController.refreshStatus()
 
         if enabled {
             adaptModeForCurrentApp()
@@ -135,23 +135,20 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
 
     func behaviorDidChangeForApp(notification: Notification) {
         guard applicationIsEnabled,
-              let userInfo = notification.userInfo,
-              let id = userInfo["id"] as? String,
-              id == currentAppID else { return }
+              let payload = BehaviorDidChangePayload(userInfo: notification.userInfo),
+              payload.id == currentAppID else { return }
 
-        let source = userInfo["source"] as? NotificationSource ?? .undefined
-        let behavior = userInfo["behavior"] as? AppBehavior
-        adaptModeForCurrentApp(sendsModeNotification: source != .fnKey) { [weak self] succeeded in
+        adaptModeForCurrentApp(sendsModeNotification: payload.source != .fnKey) { [weak self] succeeded in
             guard succeeded,
-                  source == .fnKey,
-                  let behavior,
+                  payload.source == .fnKey,
                   let appName = self?.currentAppName else { return }
-            UserNotificationHelper.sendFKeyChangedAppBehaviorTo(behavior, appName: appName)
+            UserNotificationHelper.sendFKeyChangedAppBehaviorTo(payload.behavior, appName: appName)
         }
     }
 
     func switchMethodDidChange(notification: Notification) {
-        guard let userInfo = notification.userInfo, let method = userInfo["method"] as? SwitchMethod else { return }
+        guard let payload = SwitchMethodDidChangePayload(userInfo: notification.userInfo) else { return }
+        let method = payload.method
         switchMethod = method
         switch method {
         case .window, .hybrid:
@@ -192,7 +189,7 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
         isSuspended = false
         applyAsObserver()
         guard applicationIsEnabled else {
-            statusMenuController.setStatus(mode: currentMode, applicationIsEnabled: false)
+            statusMenuController.refreshStatus()
             return
         }
         applyKeyboard(mode: currentMode, sendsModeNotification: false)
@@ -202,40 +199,69 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
         if switchMethod != .key {
             startObservingBehaviorChangesIfNeeded()
         }
-        if !isObservingSwitchMethodChanges {
-            startObservingSwitchMethodDidChange()
-            isObservingSwitchMethodChanges = true
-        }
-        if !isObservingActiveApplicationChanges {
-            startObservingActiveApplicationDidChange()
-            isObservingActiveApplicationChanges = true
-        }
+        startObservingSwitchMethodChangesIfNeeded()
+        startObservingActiveApplicationChangesIfNeeded()
         adaptToAccessibilityTrust()
     }
 
     private func resignAsObserver() {
         stopObservingBehaviorChangesIfNeeded()
-        if isObservingSwitchMethodChanges {
-            stopObservingSwitchMethodDidChange()
-            isObservingSwitchMethodChanges = false
-        }
-        if isObservingActiveApplicationChanges {
-            stopObservingActiveApplicationDidChange()
-            isObservingActiveApplicationChanges = false
-        }
+        stopObservingSwitchMethodChangesIfNeeded()
+        stopObservingActiveApplicationChangesIfNeeded()
         stopMonitoringFlagKey()
     }
 
+    // Observer tokens keep the started/stopped state, so the start and stop
+    // calls stay idempotent across sleep and wake.
     private func startObservingBehaviorChangesIfNeeded() {
-        guard !isObservingBehaviorChanges else { return }
-        startObservingBehaviorDidChange()
-        isObservingBehaviorChanges = true
+        guard behaviorChangeObserverToken == nil else { return }
+        behaviorChangeObserverToken = NotificationCenter.default.addObserver(
+            forName: .BehaviorDidChangeForApp,
+            object: nil,
+            queue: nil
+        ) { [weak self] notification in
+            self?.behaviorDidChangeForApp(notification: notification)
+        }
     }
 
     private func stopObservingBehaviorChangesIfNeeded() {
-        guard isObservingBehaviorChanges else { return }
-        stopObservingBehaviorDidChange()
-        isObservingBehaviorChanges = false
+        guard let token = behaviorChangeObserverToken else { return }
+        NotificationCenter.default.removeObserver(token)
+        behaviorChangeObserverToken = nil
+    }
+
+    private func startObservingSwitchMethodChangesIfNeeded() {
+        guard switchMethodObserverToken == nil else { return }
+        switchMethodObserverToken = NotificationCenter.default.addObserver(
+            forName: .SwitchMethodDidChange,
+            object: nil,
+            queue: nil
+        ) { [weak self] notification in
+            self?.switchMethodDidChange(notification: notification)
+        }
+    }
+
+    private func stopObservingSwitchMethodChangesIfNeeded() {
+        guard let token = switchMethodObserverToken else { return }
+        NotificationCenter.default.removeObserver(token)
+        switchMethodObserverToken = nil
+    }
+
+    private func startObservingActiveApplicationChangesIfNeeded() {
+        guard activeApplicationObserverToken == nil else { return }
+        activeApplicationObserverToken = NSWorkspace.shared.notificationCenter.addObserver(
+            forName: NSWorkspace.didActivateApplicationNotification,
+            object: nil,
+            queue: nil
+        ) { [weak self] notification in
+            self?.activeApplicationDidChange(notification: notification)
+        }
+    }
+
+    private func stopObservingActiveApplicationChangesIfNeeded() {
+        guard let token = activeApplicationObserverToken else { return }
+        NSWorkspace.shared.notificationCenter.removeObserver(token)
+        activeApplicationObserverToken = nil
     }
 
     @discardableResult
@@ -253,8 +279,6 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
     ) {
         let behavior = AppManager.default.behaviorForApp(id: currentAppID)
         let mode = KeyboardModePolicy.desiredMode(
-            isDisabled: !applicationIsEnabled,
-            launchMode: onLaunchKeyboardMode,
             switchMethod: switchMethod,
             appBehavior: behavior,
             defaultMode: AppManager.default.defaultFKeyMode
@@ -277,24 +301,19 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
                 return
             }
 
+            if self.pendingMode == mode {
+                self.pendingMode = nil
+            }
+
             switch result {
             case .success(let didChange):
                 self.currentMode = mode
-                if self.pendingMode == mode {
-                    self.pendingMode = nil
-                }
-                self.statusMenuController.setStatus(
-                    mode: mode,
-                    applicationIsEnabled: self.applicationIsEnabled
-                )
+                self.statusMenuController.refreshStatus()
                 if didChange && sendsModeNotification && self.applicationIsEnabled {
                     UserNotificationHelper.sendModeChangedTo(mode)
                 }
                 completion?(true)
             case .failure(let error):
-                if self.pendingMode == mode {
-                    self.pendingMode = nil
-                }
                 os_log("Unable to change FKey mode: %@", type: .error, error.localizedDescription)
                 AppErrorManager.showError(withReason: error.localizedDescription)
                 completion?(false)
@@ -306,52 +325,48 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
     private func manageKeyPress(event: NSEvent) -> Bool {
         guard applicationIsEnabled else { return false }
 
-        if event.type == .keyDown,
-           AppManager.default.toggleShortcutEnabled,
-           let storedKeyCode = UInt16(exactly: AppManager.default.toggleShortcutKeyCode),
-           KeyboardShortcut(
-                keyCode: storedKeyCode,
-                modifiers: NSEvent.ModifierFlags(rawValue: UInt(AppManager.default.toggleShortcutModifiers))
-           ).matches(
-                keyCode: event.keyCode,
-                modifiers: event.modifierFlags,
-                isRepeat: event.isARepeat
-           ) {
+        if event.type == .keyDown, matchesToggleShortcut(event) {
+            fnKeyDetector.keyDown()
             toggleKeyboardMode()
             return true
         }
 
         guard switchMethod != .window else { return false }
-        if event.type == .flagsChanged {
-            if event.modifierFlags.contains(.function) {
-                if event.keyCode == 63 {
-                    fnDownTimestamp = event.timestamp
-                    shouldHandleFNKey = true
-                } else {
-                    fnDownTimestamp = nil
-                    shouldHandleFNKey = false
-                }
-            } else {
-                if shouldHandleFNKey, let timestamp = fnDownTimestamp {
-                    let delta = (event.timestamp - timestamp) * 1000
-                    shouldHandleFNKey = false
-                    if event.keyCode == 63, delta <= AppManager.default.fnKeyMaximumDelay {
-                        switch switchMethod {
-                        case .key:
-                            fnKeyPressedImpactsGlobal()
-                        case .hybrid:
-                            fnKeyPressedImpactsApp()
-                        default:
-                            return false
-                        }
-                    }
-                }
-            }
-        } else if shouldHandleFNKey {
-            shouldHandleFNKey = false
-            fnDownTimestamp = nil
+
+        guard event.type == .flagsChanged else {
+            fnKeyDetector.keyDown()
+            return false
+        }
+
+        guard fnKeyDetector.flagsChanged(
+            keyCode: event.keyCode,
+            isFunctionPressed: event.modifierFlags.contains(.function),
+            timestamp: event.timestamp,
+            maximumDelay: AppManager.default.fnKeyMaximumDelay
+        ) else { return false }
+
+        switch switchMethod {
+        case .key:
+            fnKeyPressedImpactsGlobal()
+        case .hybrid:
+            fnKeyPressedImpactsApp()
+        case .window:
+            break
         }
         return false
+    }
+
+    private func matchesToggleShortcut(_ event: NSEvent) -> Bool {
+        guard AppManager.default.toggleShortcutEnabled,
+              let storedKeyCode = UInt16(exactly: AppManager.default.toggleShortcutKeyCode) else { return false }
+        return KeyboardShortcut(
+            keyCode: storedKeyCode,
+            modifiers: NSEvent.ModifierFlags(rawValue: UInt(AppManager.default.toggleShortcutModifiers))
+        ).matches(
+            keyCode: event.keyCode,
+            modifiers: event.modifierFlags,
+            isRepeat: event.isARepeat
+        )
     }
 
     func toggleKeyboardMode() {
@@ -376,16 +391,13 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
         }
         let appBehavior = AppManager.default.behaviorForApp(id: currentAppID)
         let defaultBehavior = AppManager.default.defaultFKeyMode.behavior
+        // Same cycle as before: inferred -> default counterpart -> default -> inferred.
         let newAppBehavior: AppBehavior
-
-        switch appBehavior {
-        case .inferred:
+        if appBehavior == .inferred {
             newAppBehavior = defaultBehavior.counterPart
-        case defaultBehavior.counterPart:
+        } else if appBehavior == defaultBehavior.counterPart {
             newAppBehavior = defaultBehavior
-        case defaultBehavior:
-            newAppBehavior = .inferred
-        default:
+        } else {
             newAppBehavior = .inferred
         }
 
@@ -414,8 +426,7 @@ class BehaviorController: NSObject, BehaviorDidChangeObserver, DefaultModeViewCo
     }
 
     private func stopMonitoringFlagKey() {
-        shouldHandleFNKey = false
-        fnDownTimestamp = nil
+        fnKeyDetector.reset()
         if let gem = globalEventManager {
             NSEvent.removeMonitor(gem)
             globalEventManager = nil

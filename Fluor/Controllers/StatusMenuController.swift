@@ -40,8 +40,16 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
     private var preferencesController: PreferencesWindowController?
     private var runningAppsController: RunningAppWindowController?
 
-    private var displayedMode: FKeyMode = .media
-    private var applicationIsEnabled = true
+    /// Mirrors the tags of the matching items in MainMenu.xib.
+    private enum MenuItemTag {
+        static let launchAtLogin = 7
+        static let hideMenuBarItem = 8
+        static let applicationDisabled = 9
+    }
+
+    /// Live state, read from BehaviorController so this controller keeps no copy.
+    private var currentMode: FKeyMode { behaviorController?.currentMode ?? .media }
+    private var applicationIsEnabled: Bool { behaviorController?.applicationIsEnabled ?? true }
 
     var statusItem: NSStatusItem!
 
@@ -86,16 +94,16 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
     }
     
     private func setupStatusMenu() {
-        applicationIsEnabled = !AppManager.default.isDisabled
         self.statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         self.statusItem.autosaveName = "FluorStatusItem"
         self.statusItem.menu = statusMenu
-        applyMenuBarVisibility()
+        // Visibility is applied by refreshStatus() once the real mode is known; applying it
+        // here would use the default .media mode.
         adaptStatusMenuIcon()
     }
 
     private func applyMenuBarVisibility() {
-        statusItem.isVisible = !AppManager.default.hidesMenuBarItem(for: displayedMode)
+        statusItem.isVisible = !AppManager.default.hidesMenuBarItem(for: currentMode)
     }
     
     func setStatusImage(_ image: NSImage) {
@@ -103,9 +111,8 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
         statusItem.button?.image = image
     }
 
-    func setStatus(mode: FKeyMode, applicationIsEnabled: Bool) {
-        displayedMode = mode
-        self.applicationIsEnabled = applicationIsEnabled
+    /// Refreshes the icon and menu bar visibility from BehaviorController's current state.
+    func refreshStatus() {
         adaptStatusMenuIcon()
         applyMenuBarVisibility()
     }
@@ -114,7 +121,7 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
         let usesLightIcon = AppManager.default.useLightIcon
         let image: NSImage
         if applicationIsEnabled {
-            switch displayedMode {
+            switch currentMode {
             case .media:
                 image = MediaModeIcon.image(usesBackground: !usesLightIcon)
             case .function:
@@ -130,7 +137,7 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
         setStatusImage(image)
 
         let stateDescription = applicationIsEnabled
-            ? displayedMode.label
+            ? currentMode.label
             : NSLocalizedString("Disabled", comment: "")
         statusItem.button?.toolTip = "Fluor — \(stateDescription)"
         statusItem.button?.setAccessibilityLabel("Fluor")
@@ -159,18 +166,16 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
     func menuWillOpen(_ menu: NSMenu) {
         self.behaviorController.adaptToAccessibilityTrust()
         let states: [(item: NSMenuItem, isOn: Bool)] = [
-            (item: self.statusMenu.item(withTag: 7), isOn: self.launchAtLoginController.launchAtLogin),
-            (item: self.statusMenu.item(withTag: 8), isOn: AppManager.default.hideMenuBarItem),
-            (item: self.statusMenu.item(withTag: 9), isOn: AppManager.default.isDisabled)
+            (item: self.statusMenu.item(withTag: MenuItemTag.launchAtLogin), isOn: self.launchAtLoginController.launchAtLogin),
+            (item: self.statusMenu.item(withTag: MenuItemTag.hideMenuBarItem), isOn: AppManager.default.hideMenuBarItem),
+            (item: self.statusMenu.item(withTag: MenuItemTag.applicationDisabled), isOn: AppManager.default.isDisabled)
         ].compactMap { state in state.item.map { (item: $0, isOn: state.isOn) } }
         states.forEach { $0.item.state = $0.isOn ? .on : .off }
     }
     
     
-    func menuNeedsToOpen(notification: Notification) { }
-    
     func menuNeedsToClose(notification: Notification) {
-        if let userInfo = notification.userInfo, let animated = userInfo["animated"] as? Bool, !animated {
+        if let payload = MenuNeedsToClosePayload(userInfo: notification.userInfo), !payload.animated {
             self.statusMenu.cancelTrackingWithoutAnimation()
         } else {
             self.statusMenu.cancelTracking()
@@ -179,29 +184,11 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
     
     
     @IBAction func editRules(_ sender: AnyObject) {
-        guard rulesController == nil else {
-            rulesController?.window?.makeKeyAndOrderFront(self)
-            NSApp.activate(ignoringOtherApps: true)
-            return
-        }
-        rulesController = RulesEditorWindowController.instantiate()
-        rulesController?.window?.delegate = self
-        rulesController?.window?.makeKeyAndOrderFront(self)
-        NSApp.activate(ignoringOtherApps: true)
+        presentWindow(&rulesController) { RulesEditorWindowController.instantiate() }
     }
     
     @IBAction func showAbout(_ sender: AnyObject) {
-        guard aboutController == nil else {
-            aboutController?.window?.makeKeyAndOrderFront(self)
-            aboutController?.window?.makeMain()
-            NSApp.activate(ignoringOtherApps: true)
-            return
-        }
-        aboutController = AboutWindowController.instantiate()
-        aboutController?.window?.delegate = self
-        aboutController?.window?.makeKeyAndOrderFront(self)
-        aboutController?.window?.makeMain()
-        NSApp.activate(ignoringOtherApps: true)
+        presentWindow(&aboutController) { AboutWindowController.instantiate() }
     }
     
     @IBAction func showPreferences(_ sender: AnyObject) {
@@ -209,35 +196,39 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
     }
 
     func showPreferencesWindow() {
-        guard preferencesController == nil else {
-            preferencesController?.window?.makeKeyAndOrderFront(self)
-            preferencesController?.window?.makeMain()
-            NSApp.activate(ignoringOtherApps: true)
-            return
-        }
-        self.preferencesController = PreferencesWindowController.instantiate()
-        preferencesController?.window?.delegate = self
-        preferencesController?.window?.makeKeyAndOrderFront(self)
-        preferencesController?.window?.makeMain()
-        NSApp.activate(ignoringOtherApps: true)
+        presentWindow(&preferencesController) { PreferencesWindowController.instantiate() }
     }
     
     @IBAction func showRunningApps(_ sender: AnyObject) {
-        guard runningAppsController == nil else {
-            runningAppsController?.window?.makeKeyAndOrderFront(self)
-            NSApp.activate(ignoringOtherApps: true)
-            return
+        presentWindow(&runningAppsController) { RunningAppWindowController.instantiate() }
+    }
+
+    /// Shows a window, or brings the existing one back, and makes it the main window.
+    private func presentWindow<Controller: NSWindowController>(
+        _ controller: inout Controller?,
+        make factory: () -> Controller
+    ) {
+        if controller == nil {
+            controller = factory()
+            controller?.window?.delegate = self
         }
-        runningAppsController = RunningAppWindowController.instantiate()
-        runningAppsController?.window?.delegate = self
-        runningAppsController?.window?.makeKeyAndOrderFront(self)
+        controller?.window?.makeKeyAndOrderFront(self)
+        controller?.window?.makeMain()
         NSApp.activate(ignoringOtherApps: true)
     }
     
     
     @IBAction func toggleApplicationState(_ sender: NSMenuItem) {
-        let disabled = sender.state == .off
-        self.behaviorController.setApplicationIsEnabled(!disabled)
+        let wasOff = sender.state == .off
+        self.behaviorController.setApplicationIsEnabled(!wasOff)
+    }
+
+    @IBAction func toggleLaunchAtLogin(_ sender: NSMenuItem) {
+        launchAtLoginController.launchAtLogin = sender.state == .off
+    }
+
+    @IBAction func toggleHideMenuBarItem(_ sender: NSMenuItem) {
+        AppManager.default.hideMenuBarItem = sender.state == .off
     }
 
     @IBAction func toggleKeyboardMode(_ sender: Any?) {
@@ -246,9 +237,5 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
     
     @IBAction func quitApplication(_ sender: AnyObject) {
         NSApp.terminate(self)
-    }
-
-    func performTerminationCleaning() {
-        behaviorController?.performTerminationCleaning()
     }
 }
