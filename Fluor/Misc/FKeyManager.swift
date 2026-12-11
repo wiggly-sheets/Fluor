@@ -29,6 +29,7 @@
 
 import Foundation
 import IOKit
+import os.log
 
 protocol FKeyModeManaging {
     func currentFKeyMode() throws -> FKeyMode
@@ -71,6 +72,9 @@ final class FKeyModeCoordinator {
         }
     }
 
+    // Intentional bounded block via queue.sync on sleep/quit paths: the process or machine
+    // exits right after, so async would never finish. Worst per invocation ~5s activateSettings
+    // + 2s poll + 5s rollback, excluding wait behind prior queued work on the serial queue.
     func applySynchronously(_ mode: FKeyMode) -> Result<Bool, Error> {
         queue.sync { Result { try manager.setCurrentFKeyMode(mode) } }
     }
@@ -122,9 +126,18 @@ enum FKeyManager {
                 throw FKeyManagerError.parameterDidNotChange
             }
         } catch {
-            try? setFunctionKeyPreference(originalMode)
-            try? applySystemSettings()
-            throw error
+            let failure = error
+            do {
+                try setFunctionKeyPreference(originalMode)
+            } catch {
+                os_log("Unable to restore the F-key preference: %@", type: .error, error.localizedDescription)
+            }
+            do {
+                try applySystemSettings()
+            } catch {
+                os_log("Unable to apply the restored F-key preference: %@", type: .error, error.localizedDescription)
+            }
+            throw failure
         }
 
         return true
