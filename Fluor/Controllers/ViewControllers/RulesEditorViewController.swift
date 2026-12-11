@@ -73,19 +73,11 @@ class RulesEditorViewController: NSViewController, BehaviorDidChangeObserver {
     }
     
     func behaviorDidChangeForApp(notification: Notification) {
-        guard let userInfo = notification.userInfo as? [String: Any], userInfo["source"] as? NotificationSource != .rule else { return }
-        guard let id = userInfo["id"] as? String, let behavior = userInfo["behavior"] as? AppBehavior, let url = userInfo["url"] as? URL else { return }
-        if let item = rulesSet.first(where: { $0.id == id }) {
-            if case .inferred = behavior {
-                itemsArrayController.removeObject(item)
-            } else {
-                item.url = url
-                item.behavior = behavior
-            }
-        } else if behavior != .inferred {
-            let item = Rule(id: id, url: url, behavior: behavior)
-            rulesSet.insert(item)
-        }
+        guard let payload = BehaviorDidChangePayload(userInfo: notification.userInfo),
+              payload.source != .rule else { return }
+        // propagate() cleared AppManager's cache before posting, so refresh from it:
+        // keeps cached instances (=== identity) and covers new/updated/inferred rules.
+        rulesSet = AppManager.default.rules
     }
     
     private func addRule() {

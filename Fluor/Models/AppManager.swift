@@ -93,9 +93,34 @@ class AppManager: BehaviorDidChangePoster {
     }
 
     var rules: Set<Rule> {
-        Set(ruleRegistry.records.map { Rule(record: $0) })
+        if let cachedRules {
+            return cachedRules
+        }
+
+        let records = ruleRegistry.records
+        let ids = Set(records.map(\.id))
+        rulesByID = rulesByID.filter { ids.contains($0.key) }
+
+        var projection = Set<Rule>()
+        for record in records {
+            // Reuse the instance per record id so table view animations keep their identity.
+            if let rule = rulesByID[record.id] {
+                if rule.url != record.url { rule.url = record.url }
+                if rule.behavior != record.behavior { rule.behavior = record.behavior }
+                projection.insert(rule)
+            } else {
+                let rule = Rule(record: record)
+                rulesByID[record.id] = rule
+                projection.insert(rule)
+            }
+        }
+
+        cachedRules = projection
+        return projection
     }
 
+    private var cachedRules: Set<Rule>?
+    private var rulesByID: [String: Rule] = [:]
     private var ruleRegistry = RuleRegistry()
     private let defaults = UserDefaults.standard
     
@@ -123,6 +148,7 @@ class AppManager: BehaviorDidChangePoster {
     
     func propagate(behavior: AppBehavior, forApp id: String, at url: URL, from source: NotificationSource) {
         guard ruleRegistry.setBehavior(behavior, for: id, at: url) else { return }
+        cachedRules = nil
         synchronizeRules()
         self.postBehaviorDidChangeNotification(id: id, url: url, behavior: behavior, source: source)
     }
@@ -133,6 +159,7 @@ class AppManager: BehaviorDidChangePoster {
     private func loadRules() {
         let storedRules = defaults.array(forKey: SettingsKey.appRules) as? [[String: Any]] ?? []
         ruleRegistry = RuleRegistry(storedValues: storedRules)
+        cachedRules = nil
     }
     
     private func synchronizeRules() {
