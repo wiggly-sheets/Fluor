@@ -38,6 +38,7 @@ final class UserNotificationEnablementViewController: NSViewController, Storyboa
     @IBOutlet weak var topConstraint: NSLayoutConstraint!
     @IBOutlet weak var bottomConstraint: NSLayoutConstraint!
     @IBOutlet weak var leadingConstraint: NSLayoutConstraint!
+    @IBOutlet weak var rowsStackView: NSStackView!
     private var stackViewConstraints: [NSLayoutConstraint] {
         [trailiingConstraint, topConstraint, bottomConstraint, leadingConstraint]
     }
@@ -56,7 +57,7 @@ final class UserNotificationEnablementViewController: NSViewController, Storyboa
     override func viewDidLoad() {
         super.viewDidLoad()
         // Auto Layout sizes the row stacks inconsistently; pin them to one row height.
-        let rows = (view.subviews.first as? NSStackView)?.arrangedSubviews.compactMap { $0 as? NSStackView } ?? []
+        let rows = rowsStackView.arrangedSubviews.compactMap { $0 as? NSStackView }
         rows.forEach { $0.heightAnchor.constraint(equalToConstant: 20).isActive = true }
     }
 

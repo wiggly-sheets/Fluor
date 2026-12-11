@@ -28,6 +28,7 @@
 
 import Foundation
 
+/// Preferences.storyboard segment order must match these raw values.
 @objc enum FKeyMode: Int {
     case media = 0
     case function
@@ -58,21 +59,11 @@ import Foundation
     }
 }
 
+/// Preferences.storyboard popup item order must match these raw values.
 @objc enum MenuBarItemHidingMode: Int {
     case always = 0
     case media
     case function
-
-    var label: String {
-        switch self {
-        case .always:
-            return NSLocalizedString("Always", comment: "")
-        case .media:
-            return NSLocalizedString("Media keys mode", comment: "")
-        case .function:
-            return NSLocalizedString("Function keys mode", comment: "")
-        }
-    }
 
     func hides(for mode: FKeyMode) -> Bool {
         switch self {
@@ -118,20 +109,6 @@ import Foundation
     case window = 0
     case hybrid
     case key
-}
-
-enum ItemKind {
-    case rule
-    case runningApp
-    
-    var source: NotificationSource {
-        switch self {
-        case .rule:
-            return .rule
-        case .runningApp:
-            return .runningApp
-        }
-    }
 }
 
 enum NotificationSource {

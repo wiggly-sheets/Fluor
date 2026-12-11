@@ -76,10 +76,7 @@ final class TableViewContentAnimator<ItemType: AnyObject>: NSObject, NSTableView
         let oldRetainedOrder = shadowObjects.filter { oldItem in
             itemsToKeep.contains { oldItem === $0 }
         }
-        let newRetainedOrder = newShadowObjects.filter { newItem in
-            itemsToKeep.contains { newItem === $0 }
-        }
-        let retainedOrderChanged = zip(oldRetainedOrder, newRetainedOrder).contains { pair in
+        let retainedOrderChanged = zip(oldRetainedOrder, itemsToKeep).contains { pair in
             pair.0 !== pair.1
         }
 

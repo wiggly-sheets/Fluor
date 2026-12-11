@@ -736,6 +736,7 @@
                     <connections>
                         <outlet property="bottomConstraint" destination="OJH-sQ-ELc" id="dus-fb-FAJ"/>
                         <outlet property="leadingConstraint" destination="SYD-7Z-CU8" id="v61-4P-Z75"/>
+                        <outlet property="rowsStackView" destination="ccL-vU-XQT" id="UNE-row-stk"/>
                         <outlet property="topConstraint" destination="K4B-rz-lU8" id="seb-09-45X"/>
                         <outlet property="trailiingConstraint" destination="2Z7-z4-qDH" id="ekc-8X-UoV"/>
                     </connections>

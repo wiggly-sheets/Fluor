@@ -44,6 +44,7 @@ final class MoverEffectView: NSView {
 
     required init?(coder: NSCoder) {
         super.init(coder: coder)
+        configureGlass()
     }
 
     private func configureGlass() {

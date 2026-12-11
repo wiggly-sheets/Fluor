@@ -27,29 +27,13 @@
 
 import Cocoa
 
-/// A segmented control that uses the standard AppKit appearance, including the
-/// Liquid Glass material that macOS provides for current controls.
+/// Overrides the legacy "rounded" style encoded in Preferences.storyboard with the
+/// standard AppKit style, so the two controls get the current system appearance.
+/// Storyboard-bound only: both instances in Preferences.storyboard name this class.
 final class GlassSegmentedControl: NSSegmentedControl {
     override func awakeFromNib() {
         super.awakeFromNib()
-        configureAppearance()
-    }
-
-    override init(frame frameRect: NSRect) {
-        super.init(frame: frameRect)
-        configureAppearance()
-    }
-
-    required init?(coder: NSCoder) {
-        super.init(coder: coder)
-        configureAppearance()
-    }
-
-    private func configureAppearance() {
         segmentStyle = .automatic
-
-        if #available(macOS 27.0, *) {
-            role = .valueSelection
-        }
     }
 }
+
