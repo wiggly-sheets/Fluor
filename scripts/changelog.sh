@@ -23,6 +23,10 @@
 #   3  no section for the version, or the section is empty
 set -euo pipefail
 
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source-path=SCRIPTDIR
+source "$SCRIPT_DIR/version.sh"
+
 usage() {
 	echo "usage: $(basename "$0") check|bump|notes [VERSION] [CHANGELOG.md]" >&2
 	exit 2
@@ -49,8 +53,7 @@ if [[ ! -f "$CHANGELOG" ]]; then
 	exit 1
 fi
 
-VERSION_RE='^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$'
-HEADING_RE='^## \[[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?\] - [0-9]{4}-[0-9]{2}-[0-9]{2}$'
+HEADING_RE="^## \\[${VERSION_CORE_RE}\\] - [0-9]{4}-[0-9]{2}-[0-9]{2}\$"
 
 # Prints the version token of a "## [X]" heading, or nothing.
 heading_version() {
@@ -115,30 +118,6 @@ validate_section() {
 	if [[ "$bullets" -eq 0 ]]; then
 		[[ "$label" == "[Unreleased]" ]] || fail "$label has no entries"
 	fi
-}
-
-semver_gt() {
-	local a="$1" b="$2" a_core b_core a_pre b_pre
-	a_core="${a%%-*}"
-	b_core="${b%%-*}"
-	a_pre=""
-	b_pre=""
-	[[ "$a" == *-* ]] && a_pre="${a#*-}"
-	[[ "$b" == *-* ]] && b_pre="${b#*-}"
-
-	local IFS=.
-	local -a a_parts b_parts
-	read -r -a a_parts <<<"$a_core"
-	read -r -a b_parts <<<"$b_core"
-	local i
-	for i in 0 1 2; do
-		if ((10#${a_parts[$i]:-0} > 10#${b_parts[$i]:-0})); then return 0; fi
-		if ((10#${a_parts[$i]:-0} < 10#${b_parts[$i]:-0})); then return 1; fi
-	done
-	[[ -z "$a_pre" && -n "$b_pre" ]] && return 0
-	[[ -n "$a_pre" && -z "$b_pre" ]] && return 1
-	[[ -z "$a_pre" && -z "$b_pre" ]] && return 1
-	[[ "$a_pre" > "$b_pre" ]]
 }
 
 check_changelog() {

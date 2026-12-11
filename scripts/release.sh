@@ -5,13 +5,16 @@
 # Usage: APP_NAME="Fluor" scripts/release.sh X.Y.Z
 set -euo pipefail
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source-path=SCRIPTDIR
+source "$SCRIPT_DIR/version.sh"
+
+ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 cd "$ROOT"
 
 VERSION="${1:-}"
 APP_NAME="${APP_NAME:-Fluor}"
 CHANGELOG="CHANGELOG.md"
-VERSION_RE='^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$'
 
 die() {
 	echo "error: $*" >&2
@@ -30,17 +33,7 @@ fi
 
 # The tag must land on the default branch. The branch is read from the remote
 # HEAD, with main and master as the fallback.
-branch="$(git symbolic-ref --quiet --short refs/remotes/origin/HEAD 2>/dev/null || true)"
-branch="${branch#origin/}"
-if [[ -z "$branch" ]]; then
-	for candidate in main master; do
-		if git rev-parse -q --verify "refs/remotes/origin/$candidate" >/dev/null; then
-			branch="$candidate"
-			break
-		fi
-	done
-fi
-[[ -n "$branch" ]] || die "the default branch is unknown; run git fetch origin first"
+branch="$(default_branch)" || die "the default branch is unknown; run git fetch origin first"
 git rev-parse -q --verify "refs/remotes/origin/$branch" >/dev/null ||
 	die "origin/$branch is not in this checkout; run git fetch origin first"
 current="$(git symbolic-ref --quiet --short HEAD || true)"

@@ -23,21 +23,7 @@ jobs:
           fetch-depth: 0
 
       - name: Select Xcode
-        run: |
-          xcode="$(find /Applications -maxdepth 1 -name 'Xcode_27*.app' -print 2>/dev/null | sort -V | tail -1)"
-          if [ -z "$xcode" ]; then
-            echo "::error::no Xcode 27 installation on this runner"
-            ls /Applications
-            exit 1
-          fi
-          sudo xcode-select -s "$xcode"
-          xcodebuild -version
-          sdk="$(xcrun --sdk macosx --show-sdk-version)"
-          echo "macOS SDK: $sdk"
-          case "$sdk" in
-            27.*) ;;
-            *) echo "::error::the macOS 27 SDK is required, found $sdk"; exit 1 ;;
-          esac
+        uses: ./.github/actions/select-xcode
 
       - name: Install create-dmg
         run: brew install create-dmg
@@ -49,19 +35,23 @@ jobs:
         run: |
           set -euo pipefail
           version="${REF_NAME#v}"
-          if ! printf '%s' "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$'; then
+          scripts/version.sh validate "$version" || {
             echo "::error::the version \"$version\" is not valid"
             exit 1
-          fi
+          }
           echo "The release builds version $version."
           echo "version=$version" >> "$GITHUB_OUTPUT"
 
       - name: The tag must sit on the default branch
         run: |
           set -euo pipefail
-          git fetch --quiet origin main
-          if ! git merge-base --is-ancestor HEAD origin/main; then
-            echo "::error::the tag ${GITHUB_REF_NAME} is not on origin/main; cut it from the default branch"
+          branch="$(scripts/version.sh branch)" || {
+            echo "::error::the default branch is unknown; the checkout has no origin/HEAD"
+            exit 1
+          }
+          git fetch --quiet origin "$branch"
+          if ! git merge-base --is-ancestor HEAD "origin/$branch"; then
+            echo "::error::the tag ${GITHUB_REF_NAME} is not on origin/$branch; cut it from the default branch"
             exit 1
           fi
 

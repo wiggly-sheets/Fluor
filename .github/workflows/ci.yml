@@ -21,22 +21,11 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Check Xcode source membership
+        run: scripts/check-sources.sh
+
       - name: Select Xcode
-        run: |
-          xcode="$(find /Applications -maxdepth 1 -name 'Xcode_27*.app' -print 2>/dev/null | sort -V | tail -1)"
-          if [ -z "$xcode" ]; then
-            echo "::error::no Xcode 27 installation on this runner"
-            ls /Applications
-            exit 1
-          fi
-          sudo xcode-select -s "$xcode"
-          xcodebuild -version
-          sdk="$(xcrun --sdk macosx --show-sdk-version)"
-          echo "macOS SDK: $sdk"
-          case "$sdk" in
-            27.*) ;;
-            *) echo "::error::the macOS 27 SDK is required, found $sdk"; exit 1 ;;
-          esac
+        uses: ./.github/actions/select-xcode
 
       - name: Install create-dmg
         run: brew install create-dmg
@@ -47,16 +36,15 @@ jobs:
       - name: Run the test suite
         run: make test
 
-      # app builds the arm64 and the x86_64 bundle; verify checks each architecture.
-      - name: Build both shipping bundles
-        run: make app VERSION=0.0.0-ci
-
-      - name: Verify both bundles
-        run: make verify VERSION=0.0.0-ci
-
-      # release-artifacts writes the checksum file and verifies it.
+      # release-artifacts builds both bundles through dmg -> app-arm && app-intel,
+      # writes the checksum file and verifies it.
       - name: Build the release artifacts
         run: make release-artifacts VERSION=0.0.0-ci
+
+      # verify checks the architecture, the version and the signature of each bundle.
+      # release-artifacts does not run these checks: it only verifies checksums.txt.
+      - name: Verify both bundles
+        run: make verify VERSION=0.0.0-ci
 
       - name: Remove the build products
         run: make clean
