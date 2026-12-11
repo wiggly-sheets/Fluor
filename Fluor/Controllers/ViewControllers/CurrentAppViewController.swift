@@ -101,9 +101,10 @@ class CurrentAppViewController: NSViewController, BehaviorDidChangeObserver, Act
     }
     
     func behaviorDidChangeForApp(notification: Notification) {
-        guard let userInfo = notification.userInfo as? [String: Any], userInfo["source"] as? NotificationSource != .mainMenu else { return }
-        guard let id = userInfo["id"] as? String, self.currentAppID == id, let behavior = userInfo["behavior"] as? AppBehavior else { return }
-        
-        behaviorSegment.setSelected(true, forSegment: behavior.rawValue)
+        guard let payload = BehaviorDidChangePayload(userInfo: notification.userInfo),
+              payload.source != .mainMenu,
+              self.currentAppID == payload.id else { return }
+
+        behaviorSegment.setSelected(true, forSegment: payload.behavior.rawValue)
     }
 }

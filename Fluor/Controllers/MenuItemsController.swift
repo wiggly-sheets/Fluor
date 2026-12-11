@@ -60,9 +60,9 @@ class MenuItemsController: NSObject, SwitchMethodDidChangeObserver, TriggerSecti
     
     
     func switchMethodDidChange(notification: Notification) {
-        guard let method = notification.userInfo?["method"] as? SwitchMethod,
-            method != currentAppViewController.currentSwitchMethod else { return }
-        switch method {
+        guard let payload = SwitchMethodDidChangePayload(userInfo: notification.userInfo),
+            payload.method != currentAppViewController.currentSwitchMethod else { return }
+        switch payload.method {
         case .key:
             currentAppViewController.shrinkView()
         case .window, .hybrid:
@@ -72,8 +72,8 @@ class MenuItemsController: NSObject, SwitchMethodDidChangeObserver, TriggerSecti
     
     
     @objc func triggerSectionVisibilityDidChange(notification: Notification) {
-        guard let visible = notification.userInfo?["visible"] as? Bool else { return }
-        if visible {
+        guard let payload = TriggerSectionVisibilityDidChangePayload(userInfo: notification.userInfo) else { return }
+        if payload.visible {
             self.showTriggerSection()
         } else {
             self.hideTriggerSection()

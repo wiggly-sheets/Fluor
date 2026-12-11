@@ -83,9 +83,9 @@ final class RunningApp: Item, BehaviorDidChangeObserver {
     }
     
     func behaviorDidChangeForApp(notification: Notification) {
-        guard let id = notification.userInfo?["id"] as? String, self.id == id,
-            let appBehavior = notification.userInfo?["behavior"] as? AppBehavior else { return }
-        self.behavior = appBehavior
+        guard let payload = BehaviorDidChangePayload(userInfo: notification.userInfo),
+              self.id == payload.id else { return }
+        self.behavior = payload.behavior
     }
 }
 
