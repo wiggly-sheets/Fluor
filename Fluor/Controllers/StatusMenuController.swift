@@ -97,6 +97,11 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
         self.statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         self.statusItem.autosaveName = "FluorStatusItem"
         self.statusItem.menu = statusMenu
+        // Menu icons were dropped from the xib so the list reads evenly; clear any that AppKit
+        // restores for standard actions.
+        for item in statusMenu.items where !item.isSeparatorItem {
+            item.image = nil
+        }
         // Visibility is applied by refreshStatus() once the real mode is known; applying it
         // here would use the default .media mode.
         adaptStatusMenuIcon()
@@ -213,7 +218,9 @@ class StatusMenuController: NSObject, NSMenuDelegate, NSWindowDelegate, MenuCont
             controller?.window?.delegate = self
         }
         controller?.window?.makeKeyAndOrderFront(self)
-        controller?.window?.makeMain()
+        if controller?.window?.canBecomeMain == true {
+            controller?.window?.makeMain()
+        }
         NSApp.activate(ignoringOtherApps: true)
     }
     
