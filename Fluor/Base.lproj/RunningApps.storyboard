@@ -15,33 +15,6 @@
                         <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
                         <rect key="contentRect" x="312" y="145" width="320" height="480"/>
                         <rect key="screenRect" x="0.0" y="0.0" width="1680" height="1050"/>
-                        <toolbar key="toolbar" implicitIdentifier="0087966B-D008-4DF2-BCEE-4380C9011E3A" autosavesConfiguration="NO" allowsUserCustomization="NO" displayMode="iconOnly" sizeMode="regular" id="aB4-bd-tDO">
-                            <allowedToolbarItems>
-                                <toolbarItem implicitItemIdentifier="A9956174-BE0D-4A90-8B1E-150422EB5AC6" label="Search" paletteLabel="Search" id="u25-IX-3ln">
-                                    <nil key="toolTip"/>
-                                    <size key="minSize" width="80" height="22"/>
-                                    <size key="maxSize" width="10000" height="22"/>
-                                    <searchField key="view" wantsLayer="YES" verticalHuggingPriority="750" textCompletion="NO" id="UHq-JH-zfh">
-                                        <rect key="frame" x="0.0" y="14" width="131" height="22"/>
-                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                                        <searchFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" continuous="YES" borderStyle="bezel" usesSingleLineMode="YES" bezelStyle="round" id="kPV-xA-Pus">
-                                            <font key="font" metaFont="system"/>
-                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
-                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
-                                        </searchFieldCell>
-                                        <connections>
-                                            <action selector="filterAppList:" target="GhL-73-3vr" id="Px0-IK-mLA"/>
-                                        </connections>
-                                    </searchField>
-                                </toolbarItem>
-                                <toolbarItem implicitItemIdentifier="NSToolbarFlexibleSpaceItem" id="7Ul-5c-w6m"/>
-                            </allowedToolbarItems>
-                            <defaultToolbarItems>
-                                <toolbarItem reference="7Ul-5c-w6m"/>
-                                <toolbarItem reference="u25-IX-3ln"/>
-                                <toolbarItem reference="7Ul-5c-w6m"/>
-                            </defaultToolbarItems>
-                        </toolbar>
                         <connections>
                             <outlet property="delegate" destination="GhL-73-3vr" id="vvK-dB-eny"/>
                         </connections>
@@ -196,7 +169,7 @@
                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="300" id="Wte-qd-uKo"/>
                                     <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="480" id="XJw-e0-OMd"/>
                                 </constraints>
-                                <edgeInsets key="contentInsets" left="0.0" right="0.0" top="55" bottom="26"/>
+                                <edgeInsets key="contentInsets" left="0.0" right="0.0" top="28" bottom="26"/>
                                 <scroller key="horizontalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" horizontal="YES" id="IDN-7E-eFS">
                                     <rect key="frame" x="0.0" y="427" width="320" height="16"/>
                                     <autoresizingMask key="autoresizingMask"/>
@@ -270,8 +243,7 @@
                 <arrayController editable="NO" selectsInsertedObjects="NO" avoidsEmptySelection="NO" automaticallyRearrangesObjects="YES" id="CLA-Ew-1SV">
                     <connections>
                         <binding destination="d1L-i9-UVk" name="contentArray" keyPath="self.runningAppsArray" id="TzU-6X-a8R"/>
-                        <binding destination="d1L-i9-UVk" name="filterPredicate" keyPath="self.searchPredicate" id="dcX-v6-eSI"/>
-                        <binding destination="d1L-i9-UVk" name="sortDescriptors" keyPath="self.sortDescriptors" previousBinding="dcX-v6-eSI" id="yBT-GJ-zQr"/>
+                        <binding destination="d1L-i9-UVk" name="sortDescriptors" keyPath="self.sortDescriptors" id="yBT-GJ-zQr"/>
                     </connections>
                 </arrayController>
             </objects>
@@ -279,11 +251,9 @@
         </scene>
     </scenes>
     <resources>
-        <image name="App" width="24" height="24"/>
         <image name="AppleMode" width="16" height="16"/>
         <image name="DefaultMode" width="16" height="16"/>
         <image name="NSApplicationIcon" width="32" height="32"/>
         <image name="OtherMode" width="16" height="16"/>
-        <image name="Service" width="24" height="24"/>
     </resources>
 </document>

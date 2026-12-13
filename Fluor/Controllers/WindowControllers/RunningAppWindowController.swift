@@ -31,24 +31,4 @@ import Cocoa
 
 final class RunningAppWindowController: NSWindowController, StoryboardInstantiable {
     static let storyboardName: NSStoryboard.Name = .runningApps
-
-    override func windowDidLoad() {
-        super.windowDidLoad()
-        // The toolbar search field needs ~400 pt of window width; this list is short and live.
-        window?.toolbar = nil
-        // The storyboard keeps a 55 pt top inset to clear a toolbar that no longer exists.
-        if let scrollView = window?.contentViewController?.view.subviews.compactMap({ $0 as? NSScrollView }).first {
-            scrollView.contentInsets.top = 28
-        }
-    }
-    
-    @IBAction func filterAppList(_ sender: NSSearchField) {
-        let searchString = sender.stringValue
-        if searchString != "" {
-            let predicate = NSPredicate(format: "name CONTAINS[cd] %@", searchString)
-            (self.contentViewController as? RunningAppsViewController)?.searchPredicate = predicate
-        } else {
-            (self.contentViewController as? RunningAppsViewController)?.searchPredicate = nil
-        }
-    }
 }

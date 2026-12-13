@@ -347,7 +347,6 @@
         <userDefaultsController representsSharedInstance="YES" id="TM7-Ze-uQz"/>
     </objects>
     <resources>
-        <image name="About" width="16" height="16"/>
         <image name="AppSwitch" width="16" height="16"/>
         <image name="AppleMode" width="16" height="16"/>
         <image name="CheckDisabled" width="16" height="16"/>
@@ -358,9 +357,5 @@
         <image name="MixedSwitch" width="16" height="16"/>
         <image name="NSApplicationIcon" width="32" height="32"/>
         <image name="OtherMode" width="16" height="16"/>
-        <image name="Preferences" width="16" height="16"/>
-        <image name="Quit" width="16" height="16"/>
-        <image name="Rules" width="16" height="16"/>
-        <image name="RunningApps" width="16" height="16"/>
     </resources>
 </document>

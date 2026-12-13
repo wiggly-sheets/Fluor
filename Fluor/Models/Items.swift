@@ -58,7 +58,6 @@ final class RunningApp: Item, BehaviorDidChangeObserver {
     override var notificationSource: NotificationSource { .runningApp }
     
     let pid: pid_t
-    @objc let isApp: Bool
     
     override var hash: Int {
         Int(self.pid)
@@ -69,9 +68,8 @@ final class RunningApp: Item, BehaviorDidChangeObserver {
         return pid == other.pid
     }
     
-    init(id: String, url: URL, behavior: AppBehavior, pid: pid_t, isApp: Bool) {
+    init(id: String, url: URL, behavior: AppBehavior, pid: pid_t) {
         self.pid = pid
-        self.isApp = isApp
         
         super.init(id: id, url: url, behavior: behavior)
         

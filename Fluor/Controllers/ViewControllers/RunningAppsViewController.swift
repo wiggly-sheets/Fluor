@@ -37,7 +37,6 @@ class RunningAppsViewController: NSViewController, NSTableViewDelegate {
     @objc dynamic var showAll: Bool = AppManager.default.showAllRunningProcesses {
         didSet { self.reloadData() }
     }
-    @objc dynamic var searchPredicate: NSPredicate?
     @objc dynamic var sortDescriptors: [NSSortDescriptor] = [.init(key: "name", ascending: true, selector: #selector(NSString.caseInsensitiveCompare(_:)))]
     
     private var tableContentAnimator: TableViewContentAnimator<RunningApp>!
@@ -65,7 +64,7 @@ class RunningAppsViewController: NSViewController, NSTableViewDelegate {
         guard self.showAll || isApp else { return }
         guard !runningAppsArray.contains(where: { $0.pid == app.processIdentifier }) else { return }
         let behavior = AppManager.default.behaviorForApp(id: id)
-        let item = RunningApp(id: id, url: url, behavior: behavior, pid: app.processIdentifier, isApp: isApp)
+        let item = RunningApp(id: id, url: url, behavior: behavior, pid: app.processIdentifier)
         
         self.runningAppsArray.append(item)
     }
@@ -94,7 +93,7 @@ class RunningAppsViewController: NSViewController, NSTableViewDelegate {
             let behavior = AppManager.default.behaviorForApp(id: id)
             let pid = app.processIdentifier
             
-            return RunningApp(id: id, url: url, behavior: behavior, pid: pid, isApp: isApp)
+            return RunningApp(id: id, url: url, behavior: behavior, pid: pid)
         }
     }
     

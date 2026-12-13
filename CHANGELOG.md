@@ -13,7 +13,8 @@
 
 - Opening Rules or Running Applications no longer terminates the app.
 - Rows in the rules editor keep their height instead of overlapping.
-- The rules editor and the running apps panel no longer hide their search field or truncate their title.
+- The rules editor keeps its search field and its title visible instead of moving the search into an overflow menu.
+- The running apps panel shows its full title and no longer carries a toolbar with a search field it had no room for.
 - Settings tabs show real symbols instead of a placeholder rectangle.
 
 ## [2.8.1] - 2026-11-23

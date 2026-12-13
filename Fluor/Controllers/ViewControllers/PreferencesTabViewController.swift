@@ -33,8 +33,13 @@ class PreferencesTabViewController: NSTabViewController, TriggerSectionVisibilit
     override func viewDidLoad() {
         super.viewDidLoad()
         // The storyboard names are legacy AppKit images; some no longer resolve on macOS 26.
-        let symbols = ["gearshape", "bell", "slider.horizontal.3"]
-        for (item, symbol) in zip(tabViewItems, symbols) {
+        let symbols = [
+            "general_tab": "gearshape",
+            "notification_tab": "bell",
+            "advanced_tab": "slider.horizontal.3"
+        ]
+        for item in tabViewItems {
+            guard let identifier = item.identifier as? String, let symbol = symbols[identifier] else { continue }
             item.image = NSImage(systemSymbolName: symbol, accessibilityDescription: item.label)
         }
     }
