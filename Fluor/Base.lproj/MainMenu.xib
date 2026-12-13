@@ -21,7 +21,7 @@
             <subviews>
                 <textField wantsLayer="YES" horizontalHuggingPriority="251" verticalHuggingPriority="750" textCompletion="NO" translatesAutoresizingMaskIntoConstraints="NO" id="WoM-Ab-xgn">
                     <rect key="frame" x="18" y="6" width="51" height="16"/>
-                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" allowsUndo="NO" sendsActionOnEndEditing="YES" title="Trigger" id="AiN-Qo-Ikx">
+                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" allowsUndo="NO" sendsActionOnEndEditing="YES" title="Switch method" id="AiN-Qo-Ikx">
                         <font key="font" metaFont="systemBold"/>
                         <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
@@ -142,7 +142,7 @@
                     <modifierMask key="keyEquivalentModifierMask"/>
                 </menuItem>
                 <menuItem isSeparatorItem="YES" title="sep1" tag="6" id="qvx-bn-WPk"/>
-                <menuItem title="Manage rules..." image="Rules" id="MHf-OK-jHk">
+                <menuItem title="Manage rules..." id="MHf-OK-jHk">
                     <modifierMask key="keyEquivalentModifierMask"/>
                     <connections>
                         <action selector="editRules:" target="-2" id="iNV-Lh-37Y"/>
@@ -153,7 +153,7 @@
                         </binding>
                     </connections>
                 </menuItem>
-                <menuItem title="Running applications..." image="RunningApps" id="Ark-Du-XrQ">
+                <menuItem title="Running applications..." id="Ark-Du-XrQ">
                     <modifierMask key="keyEquivalentModifierMask"/>
                     <connections>
                         <action selector="showRunningApps:" target="-2" id="HbJ-Ou-eAA"/>
@@ -165,7 +165,7 @@
                     </connections>
                 </menuItem>
                 <menuItem isSeparatorItem="YES" id="AyI-Ds-a1s"/>
-                <menuItem title="Settings..." image="Preferences" keyEquivalent="," id="sjb-Ql-h6c">
+                <menuItem title="Settings..." keyEquivalent="," id="sjb-Ql-h6c">
                     <connections>
                         <action selector="showPreferences:" target="-2" id="3w8-7W-jxA"/>
                     </connections>
@@ -189,13 +189,13 @@
                     </connections>
                 </menuItem>
                 <menuItem isSeparatorItem="YES" id="dNi-gO-s9S"/>
-                <menuItem title="About Fluor" image="About" id="Ib7-Rw-HnK">
+                <menuItem title="About Fluor" id="Ib7-Rw-HnK">
                     <modifierMask key="keyEquivalentModifierMask"/>
                     <connections>
                         <action selector="showAbout:" target="-2" id="IUy-x1-acN"/>
                     </connections>
                 </menuItem>
-                <menuItem title="Quit" image="Quit" keyEquivalent="q" id="QjA-WT-wFW">
+                <menuItem title="Quit" keyEquivalent="q" id="QjA-WT-wFW">
                     <connections>
                         <action selector="quitApplication:" target="-2" id="9LX-lU-bpq"/>
                     </connections>

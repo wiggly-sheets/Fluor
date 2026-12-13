@@ -119,3 +119,4 @@
 "AX-PERM-TEXT.title" = "Accès au clavier pour les raccourcis";
 "AX-PERM-CELL.title" = "Autoriser l’accès…";
 "HID-MB-ADVCELL.title" = "Masquer l’élément de la barre des menus";
+"HKY-SC-CLRCELL.title" = "Effacer";

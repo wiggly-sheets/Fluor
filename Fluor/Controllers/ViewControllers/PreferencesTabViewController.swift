@@ -30,6 +30,15 @@
 import Cocoa
 
 class PreferencesTabViewController: NSTabViewController, TriggerSectionVisibilityDidChangePoster, SwitchMethodDidChangePoster {
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // The storyboard names are legacy AppKit images; some no longer resolve on macOS 26.
+        let symbols = ["gearshape", "bell", "slider.horizontal.3"]
+        for (item, symbol) in zip(tabViewItems, symbols) {
+            item.image = NSImage(systemSymbolName: symbol, accessibilityDescription: item.label)
+        }
+    }
+
     @IBAction func requestAccessibilityPermission(_ sender: Any) {
         guard !AXIsProcessTrusted() else { return }
         let options: NSDictionary = [kAXTrustedCheckOptionPrompt.takeRetainedValue(): true]
