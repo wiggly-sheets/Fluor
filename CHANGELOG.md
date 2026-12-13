@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+### Changed
+
+- The media keys glyph is the globe symbol used in the menu bar icon.
+- The About window uses a system font for the app name and evenly sized buttons.
+- Settings labels and their controls line up in one column, and the shortcut is cleared with a labelled button.
+- The menu no longer mixes icons and plain items.
+
+### Fixed
+
+- Opening Rules or Running Applications no longer terminates the app.
+- Rows in the rules editor keep their height instead of overlapping.
+- The rules editor and the running apps panel no longer hide their search field or truncate their title.
+- Settings tabs show real symbols instead of a placeholder rectangle.
+
 ## [2.8.1] - 2026-11-23
 
 ### Changed
