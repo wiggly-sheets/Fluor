@@ -31,6 +31,12 @@ import Cocoa
 
 final class RulesEditorWindowController: NSWindowController, StoryboardInstantiable {
     static let storyboardName: NSStoryboard.Name = .rulesEditor
+
+    override func windowDidLoad() {
+        super.windowDidLoad()
+        // The search field needs ~400 pt; below that the toolbar hides it in an overflow menu.
+        window?.contentMinSize = NSSize(width: 400, height: 400)
+    }
     
     @IBAction func filterRuleList(_ sender: NSSearchField) {
         let searchString = sender.stringValue

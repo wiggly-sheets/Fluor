@@ -148,20 +148,6 @@
                                                                                         <real value="3.4028234663852886e+38"/>
                                                                                     </customSpacing>
                                                                                 </stackView>
-                                                                                <button translatesAutoresizingMaskIntoConstraints="NO" id="Jny-9j-WOO">
-                                                                                    <rect key="frame" x="213" y="8" width="24" height="24"/>
-                                                                                    <buttonCell key="cell" type="bevel" bezelStyle="regularSquare" image="Service" imagePosition="only" alternateImage="App" enabled="NO" imageScaling="proportionallyUpOrDown" inset="2" id="NKc-Hc-rii">
-                                                                                        <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
-                                                                                        <font key="font" metaFont="system"/>
-                                                                                    </buttonCell>
-                                                                                    <connections>
-                                                                                        <binding destination="fBD-cm-jK2" name="value" keyPath="objectValue.isApp" id="4Uq-tX-wIU">
-                                                                                            <dictionary key="options">
-                                                                                                <bool key="NSConditionallySetsEnabled" value="NO"/>
-                                                                                            </dictionary>
-                                                                                        </binding>
-                                                                                    </connections>
-                                                                                </button>
                                                                             </subviews>
                                                                             <visibilityPriorities>
                                                                                 <integer value="1000"/>
