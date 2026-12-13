@@ -8,7 +8,7 @@
 /* Class = "NSSegmentedCell"; 1I5-bW-HGh.ibShadowedToolTips[2] = "Function keys mode"; ObjectID = "1I5-bW-HGh"; */
 "1I5-bW-HGh.ibShadowedToolTips[2]" = "功能键模式";
 
-/* Class = "NSTextFieldCell"; title = "Trigger"; ObjectID = "AiN-Qo-Ikx"; */
+/* Class = "NSTextFieldCell"; title = "Switch method"; ObjectID = "AiN-Qo-Ikx"; */
 "AiN-Qo-Ikx.title" = "切换方式";
 
 /* Class = "NSMenuItem"; title = "Running applications..."; ObjectID = "Ark-Du-XrQ"; */
