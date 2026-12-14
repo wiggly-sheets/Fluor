@@ -239,7 +239,7 @@ define build_bundle
 	@mkdir -p "$(ROOT)/$(DIST_DIR)"
 	@rm -rf "$(3)"
 	@mkdir -p "$(3)/Contents/MacOS" "$(3)/Contents/Resources/Base.lproj"
-	@tmp=$$(mktemp -d); set -e; \
+	@tmp=$$(mktemp -d); set -e; trap 'rm -rf "$$tmp"' EXIT; \
 	for arch in $(2); do \
 		swift build --package-path "$(ROOT)" -c release --arch $$arch > /dev/null; \
 		bin=$$(swift build --package-path "$(ROOT)" -c release --arch $$arch --show-bin-path); \
@@ -252,7 +252,7 @@ define build_bundle
 	fi; \
 	rm -rf "$$tmp"
 	@cp "$(ROOT)/Fluor/Info.plist" "$(3)/Contents/Info.plist"
-	@if [ -n "$(strip $(VERSION))" ]; then \
+	@if [ -n "$(strip $(VERSION))" ]; then set -e; \
 		/usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $(VERSION)" "$(3)/Contents/Info.plist"; \
 		/usr/libexec/PlistBuddy -c "Set :CFBundleVersion $(BUILD_NUMBER)" "$(3)/Contents/Info.plist"; \
 	fi
