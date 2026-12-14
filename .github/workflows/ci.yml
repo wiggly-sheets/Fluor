@@ -21,9 +21,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Check Xcode source membership
-        run: scripts/check-sources.sh
-
       - name: Select Xcode
         uses: ./.github/actions/select-xcode
 

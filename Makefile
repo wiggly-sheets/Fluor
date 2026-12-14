@@ -12,14 +12,9 @@ SPM_DIR     := .build
 INSTALL_DIR ?= $(HOME)/Applications
 INSTALL_APP := $(INSTALL_DIR)/$(APP_NAME).app
 
-XCODE_PROJECT := Fluor.xcodeproj
-XCODE_SCHEME  := Fluor
-XCODE_CONFIG  := Release
-
 # Root of the repository, so every target works from any directory.
 ROOT := $(patsubst %/,%,$(dir $(abspath $(lastword $(MAKEFILE_LIST)))))
 
-DERIVED_DATA := $(ROOT)/$(BUILD_DIR)/DerivedData
 DMG_STAGE    := $(ROOT)/$(BUILD_DIR)/dmg-stage
 
 DIST_APP_ARM   := $(ROOT)/$(DIST_DIR)/$(APP_NAME)-arm64.app
@@ -48,11 +43,9 @@ ifeq ($(strip $(VERSION_DIGITS)),)
 $(error the version "$(VERSION)" holds no digits, so it has no build number)
 endif
 BUILD_NUMBER  := $(shell echo $$(( $(VERSION_DIGITS) * 10 )))
-VERSION_FLAGS := MARKETING_VERSION=$(VERSION) CURRENT_PROJECT_VERSION=$(BUILD_NUMBER)
 else
 VERSION_DIGITS :=
 BUILD_NUMBER  :=
-VERSION_FLAGS :=
 endif
 
 # A disk image carries the version when one is given, so a release writes
@@ -76,7 +69,6 @@ help:
 		'  help                 List every target (default).' \
 		'  build                Debug build of the SwiftPM package.' \
 		'  test                 Run the changelog check and the SwiftPM test suite.' \
-		'  project              Regenerate Fluor.xcodeproj from project.yml with XcodeGen.' \
 		'  verify               Check both bundles: architecture, version and signature.' \
 		'  run                  Install the bundle of this Mac into ~/Applications and launch it.' \
 		'  install              Copy the bundle of this Mac into ~/Applications.' \
@@ -98,22 +90,21 @@ help:
 		'' \
 		'Notes' \
 		'  CHANGELOG.md follows the shared shape and `make test` checks it.' \
-		'  The app bundle comes from Xcode, not from SwiftPM. Xcode compiles the' \
-		'  storyboards, the xib files, the asset catalog and the Icon Composer icon,' \
-		'  and the app looks its resources up in the main bundle. `swift build` alone' \
-		'  produces a bare executable without resources.' \
+		'  The build is Swift Package Manager only. `swift build` compiles the binary;' \
+		'  the Makefile assembles the bundle by hand: ibtool compiles the storyboards' \
+		'  and xib files, actool compiles the asset catalog and the Icon Composer icon,' \
+		'  and the app looks its resources up in the main bundle.' \
 		'  Fluor builds one bundle per architecture for Apple silicon (arm64) and for' \
 		'  Intel (x86_64): dist/Fluor-arm64.app and dist/Fluor-x86_64.app. A release' \
 		'  publishes both disk images with one release/checksums.txt. A disk image' \
 		'  carries the version when one is given: make dmg VERSION=2.8.0 writes' \
 		'  release/Fluor-2.8.0-arm64.dmg and release/Fluor-2.8.0-x86_64.dmg.' \
-		'  Signing stays ad-hoc, as it is today: CODE_SIGN_STYLE = Manual and' \
-		'  CODE_SIGN_IDENTITY = "-". There is no Developer ID identity and no' \
-		'  notarization.' \
+		'  Signing stays ad-hoc: codesign --force --sign - with the hardened runtime.' \
+		'  There is no Developer ID identity and no notarization.' \
 		'  `make release VERSION=2.8.0` moves [Unreleased] to the version, runs the' \
 		'  tests, builds and verifies the artifacts, commits the bump and creates the' \
-		'  annotated tag. It overrides MARKETING_VERSION without touching' \
-		'  Fluor.xcodeproj or Fluor/Info.plist. The build number is the version with' \
+		'  annotated tag. It stamps the version into the bundle Info.plist without' \
+		'  editing Fluor/Info.plist. The build number is the version with' \
 		'  the dots removed, times 10: 2.7.0 gives 2700, 2.8.0 gives 2800.' \
 		'  create-dmg is required for the dmg targets: brew install create-dmg.'
 
@@ -121,11 +112,6 @@ help:
 
 build:
 	cd "$(ROOT)" && swift build
-
-## project — regenerate the Xcode project
-
-project:
-	cd "$(ROOT)" && xcodegen generate
 
 ## test — test suite
 
@@ -245,17 +231,48 @@ define check_bundle
 	codesign --verify --deep --strict "$(1)"
 endef
 
-# $(1) name of the architecture set, $(2) ARCHS for xcodebuild, $(3) destination bundle
+# $(1) name of the architecture set, $(2) space-separated architectures, $(3) destination bundle.
+# SPM builds each binary; the bundle is assembled by hand: ibtool compiles the
+# storyboards and xib files, actool compiles the asset catalog and icon,
+# localization strings are copied, and the bundle is signed ad-hoc.
 define build_bundle
 	@mkdir -p "$(ROOT)/$(DIST_DIR)"
-	xcodebuild -project "$(ROOT)/$(XCODE_PROJECT)" -scheme $(XCODE_SCHEME) \
-		-configuration $(XCODE_CONFIG) \
-		-derivedDataPath "$(DERIVED_DATA)/$(1)" \
-		ARCHS="$(2)" ONLY_ACTIVE_ARCH=NO \
-		$(VERSION_FLAGS) \
-		build
-	rm -rf "$(3)"
-	ditto "$(DERIVED_DATA)/$(1)/Build/Products/$(XCODE_CONFIG)/$(APP_NAME).app" "$(3)"
+	@rm -rf "$(3)"
+	@mkdir -p "$(3)/Contents/MacOS" "$(3)/Contents/Resources/Base.lproj"
+	@tmp=$$(mktemp -d); \
+	for arch in $(2); do \
+		swift build --package-path "$(ROOT)" -c release --arch $$arch > /dev/null; \
+		bin=$$(swift build --package-path "$(ROOT)" -c release --arch $$arch --show-bin-path); \
+		cp "$$bin/$(APP_NAME)" "$$tmp/$(APP_NAME)-$$arch"; \
+	done; \
+	if [ "$(1)" = universal ]; then \
+		lipo -create "$$tmp/$(APP_NAME)-arm64" "$$tmp/$(APP_NAME)-x86_64" -output "$(3)/Contents/MacOS/$(APP_NAME)"; \
+	else \
+		cp "$$tmp/$(APP_NAME)-$(2)" "$(3)/Contents/MacOS/$(APP_NAME)"; \
+	fi; \
+	rm -rf "$$tmp"
+	@cp "$(ROOT)/Fluor/Info.plist" "$(3)/Contents/Info.plist"
+	@if [ -n "$(strip $(VERSION))" ]; then \
+		/usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $(VERSION)" "$(3)/Contents/Info.plist"; \
+		/usr/libexec/PlistBuddy -c "Set :CFBundleVersion $(BUILD_NUMBER)" "$(3)/Contents/Info.plist"; \
+	fi
+	@printf 'APPL????' > "$(3)/Contents/PkgInfo"
+	@for f in "$(ROOT)"/Fluor/Base.lproj/*.storyboard; do \
+		name=$$(basename "$$f" .storyboard); \
+		ibtool "$$f" --compile "$(3)/Contents/Resources/Base.lproj/$$name.storyboardc" > /dev/null; \
+	done
+	@for f in "$(ROOT)"/Fluor/Base.lproj/*.xib; do \
+		name=$$(basename "$$f" .xib); \
+		ibtool "$$f" --compile "$(3)/Contents/Resources/Base.lproj/$$name.nib" > /dev/null; \
+	done
+	@xcrun actool "$(ROOT)/Fluor/Assets.xcassets" "$(ROOT)/Fluor/AppIcon.icon" \
+		--compile "$(3)/Contents/Resources" \
+		--output-partial-info-plist "$(3)/Contents/Resources/actool-partial.plist" \
+		--platform macosx --minimum-deployment-target 26.0 --target-device mac \
+		--app-icon AppIcon --include-all-app-icons > /dev/null
+	@rm -f "$(3)/Contents/Resources/actool-partial.plist"
+	@cp -R "$(ROOT)/Fluor/en.lproj" "$(ROOT)/Fluor/fr.lproj" "$(ROOT)/Fluor/zh-Hans.lproj" "$(3)/Contents/Resources/"
+	@codesign --force --sign - --options runtime --entitlements "$(ROOT)/Fluor/Fluor.entitlements" "$(3)"
 	@echo "Built $(3)"
 endef
 

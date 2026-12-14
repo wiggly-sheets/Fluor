@@ -93,34 +93,26 @@ To build and install Fluor yourself, you need:
 - macOS 26 or later
 - Xcode 27.2 or later
 - An Apple Silicon or Intel Mac
-- [XcodeGen](https://github.com/yonaskolb/XcodeGen) when you change the project structure (`brew install xcodegen`)
 
-The Xcode project is generated from `project.yml`. The generated `Fluor.xcodeproj` is committed, so a clone opens and builds without the tool; run `make project` after editing the spec.
+The build is Swift Package Manager only. `make app` compiles each binary with `swift build`, then assembles the bundle by hand: ibtool compiles the storyboards and xib files, actool compiles the asset catalog and the Icon Composer icon, and the localization strings are copied in. To work on the code in Xcode, open `Package.swift`.
 
-Clone the repository, open the project, and run the **Fluor** scheme:
+Clone the repository and build from Terminal:
 
 ```bash
 git clone https://github.com/wiggly-sheets/fluor.git
 cd fluor
-open Fluor.xcodeproj
+make app
 ```
 
-You can also build from Terminal:
+`make app` writes `dist/Fluor-arm64.app` and `dist/Fluor-x86_64.app`. Copy the bundle for your Mac to `/Applications`. Locally built copies are ad-hoc signed, so macOS may ask you to open the app once with Finder’s **Open** command.
 
-```bash
-xcodebuild -project Fluor.xcodeproj -scheme Fluor -configuration Release build
-```
-
-Copy the resulting `Fluor.app` to `/Applications`. Locally built copies are ad-hoc signed, so macOS may ask you to open the app once with Finder’s **Open** command.
-
-The project builds for Apple Silicon and Intel. In Xcode, select the **Fluor** scheme and press <kbd>⌘R</kbd> to run a Debug build, or use the Release command above. The Sparkle updater has been removed, so updating a locally built copy means rebuilding and replacing the app in `/Applications`.
+The Sparkle updater has been removed, so updating a locally built copy means rebuilding and replacing the app in `/Applications`.
 
 ### Building from the command line
 
 The repository carries a Makefile, so the same commands work in every product repository. Run `make help` for the full list.
 
 ```bash
-make project           # regenerate Fluor.xcodeproj from project.yml
 make build             # debug build of the package
 make test              # changelog check and the test suite
 make verify            # check architecture, version and signature
@@ -131,7 +123,7 @@ make release-artifacts # build both disk images and their verified checksums fil
 make release-notes VERSION=2.8.0  # preview the changelog section
 ```
 
-The release publishes one disk image per architecture, `release/Fluor-<version>-arm64.dmg` and `release/Fluor-<version>-x86_64.dmg`, with one `release/checksums.txt`. The app and the disk images are built with Xcode, because Xcode compiles the storyboards, the xib files, the asset catalog and the app icon, and the app looks its resources up in the main bundle. `make release VERSION=2.8.0` moves `[Unreleased]` to that version, runs the tests, builds and verifies the artifacts, commits the changelog bump and creates the tag locally, then prints the commands that push the commit and the tag.
+The release publishes one disk image per architecture, `release/Fluor-<version>-arm64.dmg` and `release/Fluor-<version>-x86_64.dmg`, with one `release/checksums.txt`. The app bundle is assembled by the Makefile: ibtool compiles the storyboards and xib files, actool compiles the asset catalog and the app icon, and the app looks its resources up in the main bundle. `make release VERSION=2.8.0` moves `[Unreleased]` to that version, runs the tests, builds and verifies the artifacts, commits the changelog bump and creates the tag locally, then prints the commands that push the commit and the tag.
 
 The release workflow runs the test suite first, so a failing test blocks a release.
 

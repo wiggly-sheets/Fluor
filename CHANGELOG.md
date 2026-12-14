@@ -5,6 +5,7 @@
 ### Changed
 
 - The Xcode project is generated from `project.yml` with XcodeGen; `make project` refreshes it.
+- The build is now Swift Package Manager only: `make app` assembles the bundle with `swift build`, ibtool and actool, and no Xcode project is checked in. Open `Package.swift` in Xcode to work on the code.
 - The media keys glyph is the globe symbol used in the menu bar icon.
 - The About window uses a system font for the app name and evenly sized buttons.
 - Settings labels and their controls line up in one column, and the shortcut is cleared with a labelled button.
