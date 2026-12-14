@@ -239,7 +239,7 @@ define build_bundle
 	@mkdir -p "$(ROOT)/$(DIST_DIR)"
 	@rm -rf "$(3)"
 	@mkdir -p "$(3)/Contents/MacOS" "$(3)/Contents/Resources/Base.lproj"
-	@tmp=$$(mktemp -d); \
+	@tmp=$$(mktemp -d); set -e; \
 	for arch in $(2); do \
 		swift build --package-path "$(ROOT)" -c release --arch $$arch > /dev/null; \
 		bin=$$(swift build --package-path "$(ROOT)" -c release --arch $$arch --show-bin-path); \
@@ -259,11 +259,11 @@ define build_bundle
 	@printf 'APPL????' > "$(3)/Contents/PkgInfo"
 	@for f in "$(ROOT)"/Fluor/Base.lproj/*.storyboard; do \
 		name=$$(basename "$$f" .storyboard); \
-		ibtool "$$f" --compile "$(3)/Contents/Resources/Base.lproj/$$name.storyboardc" > /dev/null; \
+		ibtool "$$f" --compile "$(3)/Contents/Resources/Base.lproj/$$name.storyboardc" > /dev/null || exit 1; \
 	done
 	@for f in "$(ROOT)"/Fluor/Base.lproj/*.xib; do \
 		name=$$(basename "$$f" .xib); \
-		ibtool "$$f" --compile "$(3)/Contents/Resources/Base.lproj/$$name.nib" > /dev/null; \
+		ibtool "$$f" --compile "$(3)/Contents/Resources/Base.lproj/$$name.nib" > /dev/null || exit 1; \
 	done
 	@xcrun actool "$(ROOT)/Fluor/Assets.xcassets" "$(ROOT)/Fluor/AppIcon.icon" \
 		--compile "$(3)/Contents/Resources" \
