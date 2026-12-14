@@ -3,391 +3,384 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 52;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3F0A2A302014BA11009F9610 /* RunningAppsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0A2A2F2014BA11009F9610 /* RunningAppsViewController.swift */; };
-		3F0A2A332014BA2D009F9610 /* RunningApps.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3F0A2A312014BA2D009F9610 /* RunningApps.storyboard */; };
-		3F15629C23FE892A00CD0773 /* MoverImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F15629B23FE892A00CD0773 /* MoverImageView.swift */; };
-		3F16ECDF23EC459F008BC89A /* ResultExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F16ECDE23EC459F008BC89A /* ResultExtension.swift */; };
-		3F244071245D73180061960A /* UserNotificationHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F244070245D73180061960A /* UserNotificationHelper.swift */; };
-		3F2571F41FDBD43500020194 /* TableViewContentAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F2571F31FDBD43500020194 /* TableViewContentAnimator.swift */; };
-		3F266BA1246489D70005395F /* MultilinesCheckBoxLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F266BA0246489D70005395F /* MultilinesCheckBoxLabel.swift */; };
-		F10D00010000000000000001 /* GlassSegmentedControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10D00020000000000000001 /* GlassSegmentedControl.swift */; };
-		F10A00030000000000000001 /* MediaModeIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10A00040000000000000001 /* MediaModeIcon.swift */; };
-		F10A00010000000000000001 /* HotkeyRecorderButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10A00020000000000000001 /* HotkeyRecorderButton.swift */; };
-		F10A00050000000000000001 /* LaunchAtLoginController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10A00060000000000000001 /* LaunchAtLoginController.swift */; };
-		3F2CAE6A246038E30046D711 /* UserNotificationEnablementViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F2CAE69246038E30046D711 /* UserNotificationEnablementViewController.swift */; };
-		3F2CAE6C246438590046D711 /* LinkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F2CAE6B246438590046D711 /* LinkButton.swift */; };
-		3F2FA3FF1D79D094003E2AD8 /* StatusMenuController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F2FA3FE1D79D094003E2AD8 /* StatusMenuController.swift */; };
-		3F2FA4011D79D66D003E2AD8 /* DefaultModeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F2FA4001D79D66D003E2AD8 /* DefaultModeViewController.swift */; };
-		3F2FA4031D7A059F003E2AD8 /* CurrentAppViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F2FA4021D7A059F003E2AD8 /* CurrentAppViewController.swift */; };
-		3F2FA4051D7A1F87003E2AD8 /* AppManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F2FA4041D7A1F87003E2AD8 /* AppManager.swift */; };
-		F10A00070000000000000001 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10A00080000000000000001 /* AppSettings.swift */; };
-		F10A000A0000000000000001 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = F10A00090000000000000001 /* AppIcon.icon */; };
-		3F4ABD0E201937B30075B178 /* RulesEditor.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3F4ABD0C201937B30075B178 /* RulesEditor.storyboard */; };
-		3F4ABD1020193B8D0075B178 /* RulesEditorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F4ABD0F20193B8D0075B178 /* RulesEditorViewController.swift */; };
-		3F5F57582016249E002AF4C1 /* RunningAppWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F5F57572016249E002AF4C1 /* RunningAppWindowController.swift */; };
-		3F697A0C1F88D47C007BA558 /* MoverEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F697A0B1F88D47C007BA558 /* MoverEffectView.swift */; };
-		3F6D52CA2069659800517E57 /* About.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3F6D52C82069659800517E57 /* About.storyboard */; };
-		3F6D52CC2069667300517E57 /* AboutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6D52CB2069667300517E57 /* AboutViewController.swift */; };
-		3F6D52CE20696E2100517E57 /* PoppingLinkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6D52CD20696E2100517E57 /* PoppingLinkButton.swift */; };
-		3F7291F22028BC6B005C9B70 /* PreferencesWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F7291F12028BC6B005C9B70 /* PreferencesWindowController.swift */; };
-		3F7C349C1ED5EBAA0020C538 /* BehaviorController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F7C349B1ED5EBAA0020C538 /* BehaviorController.swift */; };
-		3F820C412219B63F00004813 /* Preferences.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3F820C432219B63F00004813 /* Preferences.storyboard */; };
-		3F84FE81200E655E00871275 /* StoryboardInstantiableProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F84FE80200E655E00871275 /* StoryboardInstantiableProtocol.swift */; };
-		3F883E76240050A600E2A7D7 /* Main.xib in Resources */ = {isa = PBXBuildFile; fileRef = 3F883E74240050A600E2A7D7 /* Main.xib */; };
-		3F8879911FBF41EC005C28E6 /* NSStoryboardNamesExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8879901FBF41EC005C28E6 /* NSStoryboardNamesExtension.swift */; };
-		3F8879931FBF5F2A005C28E6 /* PreferencesTabViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8879921FBF5F2A005C28E6 /* PreferencesTabViewController.swift */; };
-		3F8F93BB1EEAC9B900FCE91F /* RuleCellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8F93BA1EEAC9B900FCE91F /* RuleCellView.swift */; };
-		3F8F93BD1EEAF1EB00FCE91F /* RuleValueTransformer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8F93BC1EEAF1EB00FCE91F /* RuleValueTransformer.swift */; };
-		3F9EDD2A245C7BAF0047D1AC /* MenuItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F9EDD29245C7BAF0047D1AC /* MenuItemView.swift */; };
-		3FC44EFA1D7F169A0065D433 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FC44EF91D7F169A0065D433 /* Enums.swift */; };
-		3FC44EFC1D7F16CB0065D433 /* Items.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FC44EFB1D7F16CB0065D433 /* Items.swift */; };
-		3FCD16A51D79793600C57B22 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FCD16A41D79793600C57B22 /* AppDelegate.swift */; };
-		3FCD16A71D79793600C57B22 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3FCD16A61D79793600C57B22 /* Assets.xcassets */; };
-		3FCD16AA1D79793600C57B22 /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 3FCD16A81D79793600C57B22 /* MainMenu.xib */; };
-		3FD0AFA623C62CD400DC9533 /* FKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD0AFA523C62CD400DC9533 /* FKeyManager.swift */; };
-		F1ABCD020000000000000001 /* FnKeyPressDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1ABCD010000000000000001 /* FnKeyPressDetector.swift */; };
-		3FD0AFA823C8759A00DC9533 /* AppErrorManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD0AFA723C8759A00DC9533 /* AppErrorManager.swift */; };
-		3FE213291D89A6940023FAC2 /* NotificationHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE213281D89A6940023FAC2 /* NotificationHelpers.swift */; };
-		3FE2A5F51E5650ED0011E544 /* MenuItemsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE2A5F41E5650ED0011E544 /* MenuItemsController.swift */; };
-		3FE784DD2052F591007F6200 /* NSViewExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE784DC2052F591007F6200 /* NSViewExtension.swift */; };
-		3FE784E12053D455007F6200 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 3FE784E02053D455007F6200 /* README.md */; };
-		3FE7B6C9245DC6180027DB39 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 3FE7B6CB245DC6180027DB39 /* Localizable.strings */; };
-		3FE7E0E31D7CBE1700DC754D /* AboutWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE7E0E11D7CBE1700DC754D /* AboutWindowController.swift */; };
-		3FE7E0EA1D7CC01B00DC754D /* RulesEditorWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE7E0E81D7CC01B00DC754D /* RulesEditorWindowController.swift */; };
-		3FF2410B1EDB4E0000E524CD /* SwitchMethodViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FF2410A1EDB4E0000E524CD /* SwitchMethodViewController.swift */; };
-		F10B00010000000000000001 /* KeyboardModePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B00020000000000000001 /* KeyboardModePolicy.swift */; };
-		F10B00030000000000000001 /* KeyboardShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B00040000000000000001 /* KeyboardShortcut.swift */; };
-		F10B00050000000000000001 /* PreferenceMigration.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B00060000000000000001 /* PreferenceMigration.swift */; };
-		F10B00070000000000000001 /* RuleRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B00080000000000000001 /* RuleRegistry.swift */; };
-		F10B00090000000000000001 /* UserNotificationEnablement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B000A0000000000000001 /* UserNotificationEnablement.swift */; };
-		F10C00020000000000000001 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10C00010000000000000001 /* XCTest.framework */; };
-		F10C00200000000000000001 /* AppSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10C00100000000000000001 /* AppSettingsTests.swift */; };
-		F10C00210000000000000001 /* FKeyModeCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10C00110000000000000001 /* FKeyModeCoordinatorTests.swift */; };
-		F10C00220000000000000001 /* KeyboardModePolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10C00120000000000000001 /* KeyboardModePolicyTests.swift */; };
-		F10C00230000000000000001 /* KeyboardShortcutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10C00130000000000000001 /* KeyboardShortcutTests.swift */; };
-		F10C00240000000000000001 /* PreferenceMigrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10C00140000000000000001 /* PreferenceMigrationTests.swift */; };
-		F10C00250000000000000001 /* RuleRegistryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10C00150000000000000001 /* RuleRegistryTests.swift */; };
-		F10C00260000000000000001 /* UserNotificationEnablementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10C00160000000000000001 /* UserNotificationEnablementTests.swift */; };
-		F10C00270000000000000001 /* MenuBarItemHidingModeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10C00170000000000000001 /* MenuBarItemHidingModeTests.swift */; };
-		F10C00300000000000000001 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10A00080000000000000001 /* AppSettings.swift */; };
-		F10C00310000000000000001 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FC44EF91D7F169A0065D433 /* Enums.swift */; };
-		F10C00320000000000000001 /* KeyboardModePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B00020000000000000001 /* KeyboardModePolicy.swift */; };
-		F10C00330000000000000001 /* KeyboardShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B00040000000000000001 /* KeyboardShortcut.swift */; };
-		F10C00340000000000000001 /* PreferenceMigration.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B00060000000000000001 /* PreferenceMigration.swift */; };
-		F10C00350000000000000001 /* RuleRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B00080000000000000001 /* RuleRegistry.swift */; };
-		F10C00360000000000000001 /* UserNotificationEnablement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10B000A0000000000000001 /* UserNotificationEnablement.swift */; };
-		F10C00370000000000000001 /* FKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD0AFA523C62CD400DC9533 /* FKeyManager.swift */; };
-		F10C00380000000000000001 /* NotificationHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE213281D89A6940023FAC2 /* NotificationHelpers.swift */; };
-		F1ABCD030000000000000001 /* FnKeyPressDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1ABCD010000000000000001 /* FnKeyPressDetector.swift */; };
-		F1ABCD050000000000000001 /* FnKeyPressDetectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1ABCD040000000000000001 /* FnKeyPressDetectorTests.swift */; };
-		F1ABCD070000000000000001 /* NotificationPayloadTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1ABCD060000000000000001 /* NotificationPayloadTests.swift */; };
+		01D9E81658654379F88816AF /* NotificationHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = AED451E3A48AEB42A0C3FB4F /* NotificationHelpers.swift */; };
+		02DC4F1B95ECC19A8A1B63FD /* PreferenceMigration.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE813550B2406C80978DAAB4 /* PreferenceMigration.swift */; };
+		0397F3A38CC7A1AF5F3EDA4B /* FKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C17642BECA8FF3BB07DD41 /* FKeyManager.swift */; };
+		04B5D3292E41D26C9F87ED14 /* MenuItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D04E0E4F48244557D8D4FE95 /* MenuItemView.swift */; };
+		0627CDEF49C2CB6B5E04A431 /* PoppingLinkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3C7A67F47A461D0D3E72D8D /* PoppingLinkButton.swift */; };
+		0774DD9F7311673BBC0FF2A6 /* GlassSegmentedControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1CF262140820A32B0B2B68B /* GlassSegmentedControl.swift */; };
+		07B99E4DA8C831A47BAA188A /* UserNotificationHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD5E74DB9C02635A7D56A20C /* UserNotificationHelper.swift */; };
+		0B5D612459AE3177D333F753 /* PreferencesTabViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32F4064E7982B78324B87A57 /* PreferencesTabViewController.swift */; };
+		0CC44BAA2E96B03365A233BE /* HotkeyRecorderButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D69B31E68BF872CE07AD418 /* HotkeyRecorderButton.swift */; };
+		0EAFA2F86D6E343D311ECE99 /* NSStoryboardNamesExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9720F995AFF472B337E8B33C /* NSStoryboardNamesExtension.swift */; };
+		0F46924EC60FDC99AB47821E /* PreferenceMigration.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE813550B2406C80978DAAB4 /* PreferenceMigration.swift */; };
+		15D687A7D60025FC55985D9E /* StoryboardInstantiableProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBA22F3E8EE2FA481A942E27 /* StoryboardInstantiableProtocol.swift */; };
+		16EC3BE6F11B32FCE712CF50 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22423ED1A151DA7CB27C9F76 /* Localizable.strings */; };
+		19B74D07F1FEB55F23C5B4D5 /* UserNotificationEnablementViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CC0CEF43E98BD97BA747326 /* UserNotificationEnablementViewController.swift */; };
+		1F0E2F4100B5205A7E857DBB /* KeyboardModePolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75198314551029679200845B /* KeyboardModePolicyTests.swift */; };
+		221E61FFB46B3E095C3FCE87 /* PreferenceMigrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 804D850E2DE7811C3B52F79D /* PreferenceMigrationTests.swift */; };
+		224C7E87E2CDE127A9C9F5EB /* LinkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9E1DE6658BF8AFCBE1149C3 /* LinkButton.swift */; };
+		269A1B1CF699E874F855DE08 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 32475B06706A6E158866146F /* Localizable.strings */; };
+		273D87DE2BDB147774833116 /* RuleRegistryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93CC1A1645DBE72CC39C9457 /* RuleRegistryTests.swift */; };
+		28A66B9CB166BEEC45191798 /* RulesEditorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C74F835C97FC8F7E60715295 /* RulesEditorViewController.swift */; };
+		2ACDD69515BC2A518F38C844 /* MenuBarItemHidingModeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98A7A43BD2E1562A79AA2F2F /* MenuBarItemHidingModeTests.swift */; };
+		2BE8F4A42E8256A436A2FBEE /* Main.xib in Resources */ = {isa = PBXBuildFile; fileRef = AA34A352331255C0FB5566DB /* Main.xib */; };
+		2D4CBA31120206896603A73B /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 184AEFCB1CA47AF69E78D2A1 /* MainMenu.xib */; };
+		314F968ADE6F1BAED468924B /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E36E25F4FFB93041BA688208 /* AppSettings.swift */; };
+		33341A68F2764B77BA18A6D1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BDCFD774919B0389E41411EE /* Assets.xcassets */; };
+		3345CD5AA73B5AFA788DBAFD /* MultilinesCheckBoxLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2B34ED7CF095A4DE7AAFEC3 /* MultilinesCheckBoxLabel.swift */; };
+		3458B5362CED674DA7347CCB /* RulesEditor.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 347A34A90A886ECA99E93877 /* RulesEditor.storyboard */; };
+		37C110688C0CDDCD4AF353B6 /* MoverImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB0D8353FEDD0F05C49258F /* MoverImageView.swift */; };
+		39E08519C38D3FD523684EC3 /* RunningAppsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB9D8FFE90440F972E516D76 /* RunningAppsViewController.swift */; };
+		40DEEFE183E1BE8D9F7D9844 /* LaunchAtLoginController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96E2C824C99811B93AA4A12 /* LaunchAtLoginController.swift */; };
+		4326FC7E8DB88C56E02B702B /* UserNotificationEnablementViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CC0CEF43E98BD97BA747326 /* UserNotificationEnablementViewController.swift */; };
+		44F6B0327E8F70BA3364706A /* FKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C17642BECA8FF3BB07DD41 /* FKeyManager.swift */; };
+		4AB7B24270871F3E50D099A0 /* UserNotificationHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD5E74DB9C02635A7D56A20C /* UserNotificationHelper.swift */; };
+		4B474C82A6159AA78A394D58 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = CFE48A133C0D4B5DCB8AB3D4 /* Localizable.strings */; };
+		4FD5D55BB82A5023081BD5C3 /* NotificationHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = AED451E3A48AEB42A0C3FB4F /* NotificationHelpers.swift */; };
+		55A10F174332AF0F55043AE5 /* NSViewExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC2F2DC9A03F04B8BC8A9EB /* NSViewExtension.swift */; };
+		55B52202C3720E3F5E172C90 /* HotkeyRecorderButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D69B31E68BF872CE07AD418 /* HotkeyRecorderButton.swift */; };
+		55DC563CAA6497E31BBF3FF7 /* TableViewContentAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02E814FCDC0D6F614006FF0E /* TableViewContentAnimator.swift */; };
+		5719C6DDD02F29C3C5A1B1C2 /* GlassSegmentedControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1CF262140820A32B0B2B68B /* GlassSegmentedControl.swift */; };
+		5A98F0FF80BB1EDCE15A3C4A /* Items.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A7B2F2C9E9BCC24E5721CB3 /* Items.swift */; };
+		5B809527E908A75A5AAF51EA /* KeyboardModePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC5F748044D7CF1F00150DB6 /* KeyboardModePolicy.swift */; };
+		5BC66B2FDE43992B82718DA9 /* BehaviorController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3452780D69C75ED6ABD3BE5 /* BehaviorController.swift */; };
+		5E30D82659632450E5E1FEB0 /* BehaviorController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3452780D69C75ED6ABD3BE5 /* BehaviorController.swift */; };
+		5FECDC35FB1F64CAA138F815 /* MenuItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D04E0E4F48244557D8D4FE95 /* MenuItemView.swift */; };
+		60361358AFF7F3DE546F1C23 /* AppSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45135A0C50BF2D9F708B8C7C /* AppSettingsTests.swift */; };
+		61795823E7D5482D56D0C089 /* AboutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C55B76CB09B246EC293B7DA8 /* AboutViewController.swift */; };
+		6482268727CCA3E11BAB7A72 /* FnKeyPressDetectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40C1450006DCCFD381C10D2 /* FnKeyPressDetectorTests.swift */; };
+		65326DE905C9E5F34999B95F /* RulesEditorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C74F835C97FC8F7E60715295 /* RulesEditorViewController.swift */; };
+		69831949C225D4C429039A52 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0AC106693E04701F9A0E39 /* AppDelegate.swift */; };
+		703D2128DF70C8A97684E819 /* LinkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9E1DE6658BF8AFCBE1149C3 /* LinkButton.swift */; };
+		71AAC1C8A1EDEC136DA94D1B /* PreferencesWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 290675A1A3419A0A2AC3EDC7 /* PreferencesWindowController.swift */; };
+		73B4BCDBE841CA725D8A7ECB /* TableViewContentAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02E814FCDC0D6F614006FF0E /* TableViewContentAnimator.swift */; };
+		767997AFD9C9BFCD098291EB /* FnKeyPressDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABDBB5071AF68DD26A07AE5C /* FnKeyPressDetector.swift */; };
+		79CE9706653CFEEF45E09DDB /* CurrentAppViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 443D44A33A54D5CD1B42BBA7 /* CurrentAppViewController.swift */; };
+		7A02D865F39DBADAA1CBEC6F /* RuleRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044A7C3E57A22982B7207F11 /* RuleRegistry.swift */; };
+		7A7F3A18EE71A0653699FDF9 /* SwitchMethodViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9CEF3BD1988F1087CB41C2D /* SwitchMethodViewController.swift */; };
+		7BD74D0BAAE2C8AD621DFE0B /* About.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6775B2AE7309872B27DC993C /* About.storyboard */; };
+		7CC782E7719A72AFC5C4E6D4 /* AppManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA5669E04567CFF0139C1DB1 /* AppManager.swift */; };
+		7FE5458D4DE2750878D26E72 /* FnKeyPressDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABDBB5071AF68DD26A07AE5C /* FnKeyPressDetector.swift */; };
+		823217D1F8397DAEBC0C5FCE /* LaunchAtLoginController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96E2C824C99811B93AA4A12 /* LaunchAtLoginController.swift */; };
+		8374FC5A8509CC2FF7B9F14E /* MenuItemsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016C68EBAC9E1A82CCEC60F4 /* MenuItemsController.swift */; };
+		8389E9BA67458FDA6AC0B915 /* RuleValueTransformer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FC7EBE8039F21EA66C5FF9B /* RuleValueTransformer.swift */; };
+		88B92DE8034FA4011478C73F /* AppManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA5669E04567CFF0139C1DB1 /* AppManager.swift */; };
+		8AAD16A5B9605A28C6DD8B83 /* RulesEditorWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A2947289B3520E9E8776B50 /* RulesEditorWindowController.swift */; };
+		8AD2F5FC067EB9A82950C934 /* RuleCellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AC9F575C36C100F3A66B2FF /* RuleCellView.swift */; };
+		8CD7981FFB848DC1AFDF4929 /* KeyboardShortcutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4D57151BEEA6A2309496199 /* KeyboardShortcutTests.swift */; };
+		952D39DC2A8CD635F63F5F34 /* Items.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A7B2F2C9E9BCC24E5721CB3 /* Items.swift */; };
+		955359DAF2BE54992A58D480 /* AboutWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A4757329C492EBD22C7CCBE /* AboutWindowController.swift */; };
+		969708FE0A95EFE28B123971 /* UserNotificationEnablement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92574AF985E0893CE356A4C0 /* UserNotificationEnablement.swift */; };
+		9B3CC417974B50F3F3F5A72E /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 96A642EE668434083808BEDC /* AppIcon.icon */; };
+		9FF516873B47EB669B6CE412 /* MoverEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB8A038070D5672CD9EB2883 /* MoverEffectView.swift */; };
+		A1DC0514247756BDDF6191DE /* SwitchMethodViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9CEF3BD1988F1087CB41C2D /* SwitchMethodViewController.swift */; };
+		A3315050DB72B4BCAE9A41B8 /* KeyboardModePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC5F748044D7CF1F00150DB6 /* KeyboardModePolicy.swift */; };
+		A5A18D522E6A8E6F12F0F24D /* DefaultModeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5311CF87AFDF9A16A3EED9 /* DefaultModeViewController.swift */; };
+		A7F73373574EC266FDC9FABC /* CurrentAppViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 443D44A33A54D5CD1B42BBA7 /* CurrentAppViewController.swift */; };
+		A92145045B96477458F30343 /* StatusMenuController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E7113A3141C85D7262BC99B /* StatusMenuController.swift */; };
+		AD6319A9A374B44C82A27D43 /* StatusMenuController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E7113A3141C85D7262BC99B /* StatusMenuController.swift */; };
+		AD79F7B3F7B2C6F0AB7D8D4E /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1D203A276C5E7A3975851 /* Enums.swift */; };
+		AE389E00CABA4943510FB33F /* NotificationPayloadTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C190BD1FFC1ABA2A458E7102 /* NotificationPayloadTests.swift */; };
+		AE6F63DDA84934807B182C60 /* MediaModeIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A366EEAACE8CFF06A737FDF /* MediaModeIcon.swift */; };
+		B45DD710B6540E74BC91E404 /* RunningAppsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB9D8FFE90440F972E516D76 /* RunningAppsViewController.swift */; };
+		B728E51A5AEBAD3E1EA675C0 /* ResultExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68457DDBBA997DEA7369C17C /* ResultExtension.swift */; };
+		BCFBB65CB3292785C21E355A /* MoverImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB0D8353FEDD0F05C49258F /* MoverImageView.swift */; };
+		BDF5D9D6FAFFBC3BB595539E /* AboutWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A4757329C492EBD22C7CCBE /* AboutWindowController.swift */; };
+		C0C4F7900112F6B2A7C6A7FE /* AppErrorManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDA5F5059966F8513175F8D8 /* AppErrorManager.swift */; };
+		C16BC08D8F583B81C89032B8 /* AboutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C55B76CB09B246EC293B7DA8 /* AboutViewController.swift */; };
+		C1AD61A55479F863E6E69ACE /* MenuItemsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016C68EBAC9E1A82CCEC60F4 /* MenuItemsController.swift */; };
+		C4F268E86053319855AE7CD5 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E36E25F4FFB93041BA688208 /* AppSettings.swift */; };
+		C9C0479B27B77AB98DEB2819 /* DefaultModeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5311CF87AFDF9A16A3EED9 /* DefaultModeViewController.swift */; };
+		CD133AA4A36B97FAAF2654B2 /* NSViewExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC2F2DC9A03F04B8BC8A9EB /* NSViewExtension.swift */; };
+		CDD84429C70C5372B1E58634 /* KeyboardShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CE126DFE7683D6031B7A699 /* KeyboardShortcut.swift */; };
+		D01629E1FD89C35516E52604 /* ResultExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68457DDBBA997DEA7369C17C /* ResultExtension.swift */; };
+		D0B6E50DC86FA1FF2305AD1D /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1D203A276C5E7A3975851 /* Enums.swift */; };
+		D40D37772C7C1BE262AA4FC7 /* RuleRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044A7C3E57A22982B7207F11 /* RuleRegistry.swift */; };
+		D5ED8EA9938703DE5DBC3F7A /* StoryboardInstantiableProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBA22F3E8EE2FA481A942E27 /* StoryboardInstantiableProtocol.swift */; };
+		D64F90EF1B46EA7FAEF41CEF /* Preferences.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7839A88BF444C020E96F8988 /* Preferences.storyboard */; };
+		D7233E2D243D0EB1A217A568 /* RunningAppWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF50B928A8C706C7BB52DFA2 /* RunningAppWindowController.swift */; };
+		D91A9A4CFD9A0F12A4E3A2EF /* PreferencesTabViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32F4064E7982B78324B87A57 /* PreferencesTabViewController.swift */; };
+		D95362CC82D21AE041C0C25E /* NSStoryboardNamesExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9720F995AFF472B337E8B33C /* NSStoryboardNamesExtension.swift */; };
+		DB475392AE32F744B0D668DB /* RunningAppWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF50B928A8C706C7BB52DFA2 /* RunningAppWindowController.swift */; };
+		DC4D1B6AC70F629E5C6E68FF /* UserNotificationEnablementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F84576FD6A65A6BEABCB1C9 /* UserNotificationEnablementTests.swift */; };
+		DCF1B75E2FCCEA44145054A8 /* MoverEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB8A038070D5672CD9EB2883 /* MoverEffectView.swift */; };
+		DFFE3F2CF19CCCA5DA69A521 /* AppErrorManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDA5F5059966F8513175F8D8 /* AppErrorManager.swift */; };
+		E5CB0E7B96E24C12FCCF1F6F /* FKeyModeCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CFF4B126C4FE7C697D250ED /* FKeyModeCoordinatorTests.swift */; };
+		E613B10EC53FDF21CBE7CAE4 /* UserNotificationEnablement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92574AF985E0893CE356A4C0 /* UserNotificationEnablement.swift */; };
+		E7ADA633FE62529FF4CEC1AF /* RulesEditorWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A2947289B3520E9E8776B50 /* RulesEditorWindowController.swift */; };
+		EB5DE908E87081B4B80BB147 /* RuleCellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AC9F575C36C100F3A66B2FF /* RuleCellView.swift */; };
+		F0D704430574E97BF191F904 /* MediaModeIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A366EEAACE8CFF06A737FDF /* MediaModeIcon.swift */; };
+		F104D74338EB0E2AF095627F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0AC106693E04701F9A0E39 /* AppDelegate.swift */; };
+		F2D44E3F7854F31079CFE2DF /* PoppingLinkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3C7A67F47A461D0D3E72D8D /* PoppingLinkButton.swift */; };
+		F4CB1E2CDCA10611FF0F7C84 /* PreferencesWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 290675A1A3419A0A2AC3EDC7 /* PreferencesWindowController.swift */; };
+		F79FC91D4561427EAA56D0CA /* KeyboardShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CE126DFE7683D6031B7A699 /* KeyboardShortcut.swift */; };
+		FAB607C8E805133B114E7207 /* RuleValueTransformer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FC7EBE8039F21EA66C5FF9B /* RuleValueTransformer.swift */; };
+		FCE91B7EDF922F830C8C3483 /* MultilinesCheckBoxLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2B34ED7CF095A4DE7AAFEC3 /* MultilinesCheckBoxLabel.swift */; };
+		FE9C497A86DE22DEFAD3F9B5 /* RunningApps.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 259E23D0F7368753010E1BE5 /* RunningApps.storyboard */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXCopyFilesBuildPhase section */
-/* End PBXCopyFilesBuildPhase section */
-
 /* Begin PBXFileReference section */
-		3DF3612324C206AD00231BF5 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/MainMenu.strings"; sourceTree = "<group>"; };
-		3DF3612424C206AD00231BF5 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/RunningApps.strings"; sourceTree = "<group>"; };
-		3DF3612524C206AD00231BF5 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/RulesEditor.strings"; sourceTree = "<group>"; };
-		3DF3612624C206AD00231BF5 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Preferences.strings"; sourceTree = "<group>"; };
-		3DF3612724C206AD00231BF5 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/About.strings"; sourceTree = "<group>"; };
-		3DF3612824C206AD00231BF5 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
-		3F0A2A2F2014BA11009F9610 /* RunningAppsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunningAppsViewController.swift; sourceTree = "<group>"; };
-		3F0A2A322014BA2D009F9610 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/RunningApps.storyboard; sourceTree = "<group>"; };
-		3F15629B23FE892A00CD0773 /* MoverImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoverImageView.swift; sourceTree = "<group>"; };
-		3F16ECDE23EC459F008BC89A /* ResultExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultExtension.swift; sourceTree = "<group>"; };
-		3F244070245D73180061960A /* UserNotificationHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationHelper.swift; sourceTree = "<group>"; };
-		3F2571F31FDBD43500020194 /* TableViewContentAnimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewContentAnimator.swift; sourceTree = "<group>"; };
-		3F266BA0246489D70005395F /* MultilinesCheckBoxLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultilinesCheckBoxLabel.swift; sourceTree = "<group>"; };
-		F10A00040000000000000001 /* MediaModeIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaModeIcon.swift; sourceTree = "<group>"; };
-		F10A00020000000000000001 /* HotkeyRecorderButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyRecorderButton.swift; sourceTree = "<group>"; };
-		F10A00060000000000000001 /* LaunchAtLoginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginController.swift; sourceTree = "<group>"; };
-		3F2CAE69246038E30046D711 /* UserNotificationEnablementViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationEnablementViewController.swift; sourceTree = "<group>"; };
-		3F2CAE6B246438590046D711 /* LinkButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkButton.swift; sourceTree = "<group>"; };
-		3F2FA3FE1D79D094003E2AD8 /* StatusMenuController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StatusMenuController.swift; sourceTree = "<group>"; };
-		3F2FA4001D79D66D003E2AD8 /* DefaultModeViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DefaultModeViewController.swift; sourceTree = "<group>"; };
-		3F2FA4021D7A059F003E2AD8 /* CurrentAppViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CurrentAppViewController.swift; sourceTree = "<group>"; };
-		3F2FA4041D7A1F87003E2AD8 /* AppManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppManager.swift; sourceTree = "<group>"; };
-		F10A00080000000000000001 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
-		F10A00090000000000000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
-		3F3CFB4322131B5E00002089 /* Fluor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Fluor.entitlements; sourceTree = "<group>"; };
-		3F4ABD0D201937B30075B178 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/RulesEditor.storyboard; sourceTree = "<group>"; };
-		3F4ABD0F20193B8D0075B178 /* RulesEditorViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulesEditorViewController.swift; sourceTree = "<group>"; };
-		3F5F57572016249E002AF4C1 /* RunningAppWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunningAppWindowController.swift; sourceTree = "<group>"; };
-		3F697A0B1F88D47C007BA558 /* MoverEffectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoverEffectView.swift; sourceTree = "<group>"; };
-		3F6D52C92069659800517E57 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/About.storyboard; sourceTree = "<group>"; };
-		3F6D52CB2069667300517E57 /* AboutViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutViewController.swift; sourceTree = "<group>"; };
-		3F6D52CD20696E2100517E57 /* PoppingLinkButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoppingLinkButton.swift; sourceTree = "<group>"; };
-		3F7291F12028BC6B005C9B70 /* PreferencesWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesWindowController.swift; sourceTree = "<group>"; };
-		3F7C349B1ED5EBAA0020C538 /* BehaviorController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BehaviorController.swift; sourceTree = "<group>"; };
-		3F820C422219B63F00004813 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Preferences.storyboard; sourceTree = "<group>"; };
-		3F820C472219B6D300004813 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/RunningApps.strings; sourceTree = "<group>"; };
-		3F820C4A2219B6D400004813 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/About.strings; sourceTree = "<group>"; };
-		3F84FE80200E655E00871275 /* StoryboardInstantiableProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryboardInstantiableProtocol.swift; sourceTree = "<group>"; };
-		3F883E75240050A600E2A7D7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/Main.xib; sourceTree = "<group>"; };
-		3F8879901FBF41EC005C28E6 /* NSStoryboardNamesExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSStoryboardNamesExtension.swift; sourceTree = "<group>"; };
-		3F8879921FBF5F2A005C28E6 /* PreferencesTabViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesTabViewController.swift; sourceTree = "<group>"; };
-		3F8F93BA1EEAC9B900FCE91F /* RuleCellView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RuleCellView.swift; sourceTree = "<group>"; };
-		3F8F93BC1EEAF1EB00FCE91F /* RuleValueTransformer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RuleValueTransformer.swift; sourceTree = "<group>"; };
-		3F9EDD29245C7BAF0047D1AC /* MenuItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuItemView.swift; sourceTree = "<group>"; };
-		3FC44EF91D7F169A0065D433 /* Enums.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
-		3FC44EFB1D7F16CB0065D433 /* Items.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Items.swift; sourceTree = "<group>"; };
-		3FCD16A11D79793600C57B22 /* Fluor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fluor.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3FCD16A41D79793600C57B22 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		3FCD16A61D79793600C57B22 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		3FCD16A91D79793600C57B22 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
-		3FCD16AB1D79793600C57B22 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		3FD0AFA523C62CD400DC9533 /* FKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FKeyManager.swift; sourceTree = "<group>"; };
-		F1ABCD010000000000000001 /* FnKeyPressDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnKeyPressDetector.swift; sourceTree = "<group>"; };
-		3FD0AFA723C8759A00DC9533 /* AppErrorManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppErrorManager.swift; sourceTree = "<group>"; };
-		3FE213281D89A6940023FAC2 /* NotificationHelpers.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NotificationHelpers.swift; sourceTree = "<group>"; };
-		3FE2A5F41E5650ED0011E544 /* MenuItemsController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MenuItemsController.swift; sourceTree = "<group>"; };
-		3FE38EA02219E9B60019B889 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/MainMenu.strings; sourceTree = "<group>"; };
-		3FE38EA22219EBBC0019B889 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Preferences.strings; sourceTree = "<group>"; };
-		3FE38EA42219EF410019B889 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/RulesEditor.strings; sourceTree = "<group>"; };
-		3FE784DC2052F591007F6200 /* NSViewExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSViewExtension.swift; sourceTree = "<group>"; };
-		3FE784E02053D455007F6200 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = SOURCE_ROOT; };
-		3FE7B6CA245DC6180027DB39 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
-		3FE7B6CC245DC61D0027DB39 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
-		3FE7E0E11D7CBE1700DC754D /* AboutWindowController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AboutWindowController.swift; sourceTree = "<group>"; };
-		3FE7E0E81D7CC01B00DC754D /* RulesEditorWindowController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RulesEditorWindowController.swift; sourceTree = "<group>"; };
-		3FF2410A1EDB4E0000E524CD /* SwitchMethodViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SwitchMethodViewController.swift; sourceTree = "<group>"; };
-		F10D00020000000000000001 /* GlassSegmentedControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassSegmentedControl.swift; sourceTree = "<group>"; };
-		F10B00020000000000000001 /* KeyboardModePolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardModePolicy.swift; sourceTree = "<group>"; };
-		F10B00040000000000000001 /* KeyboardShortcut.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardShortcut.swift; sourceTree = "<group>"; };
-		F10B00060000000000000001 /* PreferenceMigration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferenceMigration.swift; sourceTree = "<group>"; };
-		F10B00080000000000000001 /* RuleRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleRegistry.swift; sourceTree = "<group>"; };
-		F10B000A0000000000000001 /* UserNotificationEnablement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationEnablement.swift; sourceTree = "<group>"; };
-		F10C00010000000000000001 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = System/Library/Frameworks/XCTest.framework; sourceTree = SDKROOT; };
-		F10C00030000000000000001 /* FluorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FluorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		F10C00100000000000000001 /* AppSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsTests.swift; sourceTree = "<group>"; };
-		F10C00110000000000000001 /* FKeyModeCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FKeyModeCoordinatorTests.swift; sourceTree = "<group>"; };
-		F10C00120000000000000001 /* KeyboardModePolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardModePolicyTests.swift; sourceTree = "<group>"; };
-		F10C00130000000000000001 /* KeyboardShortcutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardShortcutTests.swift; sourceTree = "<group>"; };
-		F10C00140000000000000001 /* PreferenceMigrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferenceMigrationTests.swift; sourceTree = "<group>"; };
-		F10C00150000000000000001 /* RuleRegistryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleRegistryTests.swift; sourceTree = "<group>"; };
-		F10C00160000000000000001 /* UserNotificationEnablementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationEnablementTests.swift; sourceTree = "<group>"; };
-		F10C00170000000000000001 /* MenuBarItemHidingModeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarItemHidingModeTests.swift; sourceTree = "<group>"; };
-		F1ABCD040000000000000001 /* FnKeyPressDetectorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnKeyPressDetectorTests.swift; sourceTree = "<group>"; };
-		F1ABCD060000000000000001 /* NotificationPayloadTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPayloadTests.swift; sourceTree = "<group>"; };
+		016C68EBAC9E1A82CCEC60F4 /* MenuItemsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuItemsController.swift; sourceTree = "<group>"; };
+		02E814FCDC0D6F614006FF0E /* TableViewContentAnimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewContentAnimator.swift; sourceTree = "<group>"; };
+		044A7C3E57A22982B7207F11 /* RuleRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleRegistry.swift; sourceTree = "<group>"; };
+		0D69B31E68BF872CE07AD418 /* HotkeyRecorderButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyRecorderButton.swift; sourceTree = "<group>"; };
+		1AD0B01CF987D495FE4B7A59 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Preferences.strings; sourceTree = "<group>"; };
+		22423ED1A151DA7CB27C9F76 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		24D6AF62388D83DF866F5C46 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Preferences.strings"; sourceTree = "<group>"; };
+		290675A1A3419A0A2AC3EDC7 /* PreferencesWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesWindowController.swift; sourceTree = "<group>"; };
+		32475B06706A6E158866146F /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		32F4064E7982B78324B87A57 /* PreferencesTabViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesTabViewController.swift; sourceTree = "<group>"; };
+		43E5766CCDBFF1EAF68C7413 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/RunningApps.strings; sourceTree = "<group>"; };
+		443D44A33A54D5CD1B42BBA7 /* CurrentAppViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentAppViewController.swift; sourceTree = "<group>"; };
+		45135A0C50BF2D9F708B8C7C /* AppSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsTests.swift; sourceTree = "<group>"; };
+		4713B7874A273A94A6C1B0A7 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/MainMenu.strings; sourceTree = "<group>"; };
+		4BC2F2DC9A03F04B8BC8A9EB /* NSViewExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSViewExtension.swift; sourceTree = "<group>"; };
+		4CC0CEF43E98BD97BA747326 /* UserNotificationEnablementViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationEnablementViewController.swift; sourceTree = "<group>"; };
+		4CFF4B126C4FE7C697D250ED /* FKeyModeCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FKeyModeCoordinatorTests.swift; sourceTree = "<group>"; };
+		4F84576FD6A65A6BEABCB1C9 /* UserNotificationEnablementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationEnablementTests.swift; sourceTree = "<group>"; };
+		50391B360BDF69E9A937A4E9 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/About.strings; sourceTree = "<group>"; };
+		57C2EDE04EEDDAF75D2631C3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/Main.xib; sourceTree = "<group>"; };
+		5A4757329C492EBD22C7CCBE /* AboutWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutWindowController.swift; sourceTree = "<group>"; };
+		5E712F8AF51AC976669F40E1 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/RunningApps.strings"; sourceTree = "<group>"; };
+		63C17642BECA8FF3BB07DD41 /* FKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FKeyManager.swift; sourceTree = "<group>"; };
+		68457DDBBA997DEA7369C17C /* ResultExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultExtension.swift; sourceTree = "<group>"; };
+		6A7B2F2C9E9BCC24E5721CB3 /* Items.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Items.swift; sourceTree = "<group>"; };
+		6E7113A3141C85D7262BC99B /* StatusMenuController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusMenuController.swift; sourceTree = "<group>"; };
+		6F5038E8010BABA22DA8F0DD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
+		72DA6CAD68BBEF5E73775D05 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/About.strings"; sourceTree = "<group>"; };
+		73313B28F10177E04580FE41 /* Fluor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fluor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		75198314551029679200845B /* KeyboardModePolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardModePolicyTests.swift; sourceTree = "<group>"; };
+		7AC9F575C36C100F3A66B2FF /* RuleCellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleCellView.swift; sourceTree = "<group>"; };
+		7CE126DFE7683D6031B7A699 /* KeyboardShortcut.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardShortcut.swift; sourceTree = "<group>"; };
+		804D850E2DE7811C3B52F79D /* PreferenceMigrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferenceMigrationTests.swift; sourceTree = "<group>"; };
+		87BEAB1CB3C356ADAA3D6D24 /* FluorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FluorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A2947289B3520E9E8776B50 /* RulesEditorWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulesEditorWindowController.swift; sourceTree = "<group>"; };
+		8A366EEAACE8CFF06A737FDF /* MediaModeIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaModeIcon.swift; sourceTree = "<group>"; };
+		8E0AC106693E04701F9A0E39 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		8F51BD5FCCDD33E50A477D21 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/RulesEditor.strings; sourceTree = "<group>"; };
+		8FC7EBE8039F21EA66C5FF9B /* RuleValueTransformer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleValueTransformer.swift; sourceTree = "<group>"; };
+		92574AF985E0893CE356A4C0 /* UserNotificationEnablement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationEnablement.swift; sourceTree = "<group>"; };
+		93CC1A1645DBE72CC39C9457 /* RuleRegistryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleRegistryTests.swift; sourceTree = "<group>"; };
+		96A642EE668434083808BEDC /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		9720F995AFF472B337E8B33C /* NSStoryboardNamesExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSStoryboardNamesExtension.swift; sourceTree = "<group>"; };
+		98A7A43BD2E1562A79AA2F2F /* MenuBarItemHidingModeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarItemHidingModeTests.swift; sourceTree = "<group>"; };
+		A3452780D69C75ED6ABD3BE5 /* BehaviorController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BehaviorController.swift; sourceTree = "<group>"; };
+		A3C7A67F47A461D0D3E72D8D /* PoppingLinkButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoppingLinkButton.swift; sourceTree = "<group>"; };
+		A4D57151BEEA6A2309496199 /* KeyboardShortcutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardShortcutTests.swift; sourceTree = "<group>"; };
+		A5C1D203A276C5E7A3975851 /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		ABDBB5071AF68DD26A07AE5C /* FnKeyPressDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnKeyPressDetector.swift; sourceTree = "<group>"; };
+		AED451E3A48AEB42A0C3FB4F /* NotificationHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationHelpers.swift; sourceTree = "<group>"; };
+		B61853D56A89AE9941AD1286 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/MainMenu.strings"; sourceTree = "<group>"; };
+		BA5669E04567CFF0139C1DB1 /* AppManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppManager.swift; sourceTree = "<group>"; };
+		BDCFD774919B0389E41411EE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C190BD1FFC1ABA2A458E7102 /* NotificationPayloadTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPayloadTests.swift; sourceTree = "<group>"; };
+		C30D70661592E8F33FA7C0F4 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/RulesEditor.strings"; sourceTree = "<group>"; };
+		C53C56B8D17FA5D63FBF5AD0 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/About.storyboard; sourceTree = "<group>"; };
+		C55B76CB09B246EC293B7DA8 /* AboutViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutViewController.swift; sourceTree = "<group>"; };
+		C74F835C97FC8F7E60715295 /* RulesEditorViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulesEditorViewController.swift; sourceTree = "<group>"; };
+		CD5E74DB9C02635A7D56A20C /* UserNotificationHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationHelper.swift; sourceTree = "<group>"; };
+		CE813550B2406C80978DAAB4 /* PreferenceMigration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferenceMigration.swift; sourceTree = "<group>"; };
+		CF50B928A8C706C7BB52DFA2 /* RunningAppWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunningAppWindowController.swift; sourceTree = "<group>"; };
+		CFE48A133C0D4B5DCB8AB3D4 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		D04E0E4F48244557D8D4FE95 /* MenuItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuItemView.swift; sourceTree = "<group>"; };
+		D151FF7CA2D36A9D4A0620DA /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Preferences.storyboard; sourceTree = "<group>"; };
+		D1CF262140820A32B0B2B68B /* GlassSegmentedControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassSegmentedControl.swift; sourceTree = "<group>"; };
+		D2B34ED7CF095A4DE7AAFEC3 /* MultilinesCheckBoxLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultilinesCheckBoxLabel.swift; sourceTree = "<group>"; };
+		D9CEF3BD1988F1087CB41C2D /* SwitchMethodViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwitchMethodViewController.swift; sourceTree = "<group>"; };
+		D9E1DE6658BF8AFCBE1149C3 /* LinkButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkButton.swift; sourceTree = "<group>"; };
+		DBA22F3E8EE2FA481A942E27 /* StoryboardInstantiableProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryboardInstantiableProtocol.swift; sourceTree = "<group>"; };
+		DC5F748044D7CF1F00150DB6 /* KeyboardModePolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardModePolicy.swift; sourceTree = "<group>"; };
+		DDA5F5059966F8513175F8D8 /* AppErrorManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppErrorManager.swift; sourceTree = "<group>"; };
+		E36E25F4FFB93041BA688208 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		E96E2C824C99811B93AA4A12 /* LaunchAtLoginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginController.swift; sourceTree = "<group>"; };
+		EB8A038070D5672CD9EB2883 /* MoverEffectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoverEffectView.swift; sourceTree = "<group>"; };
+		EBF6EBA84779A1DDE045432A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/RulesEditor.storyboard; sourceTree = "<group>"; };
+		ED5311CF87AFDF9A16A3EED9 /* DefaultModeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultModeViewController.swift; sourceTree = "<group>"; };
+		F40C1450006DCCFD381C10D2 /* FnKeyPressDetectorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnKeyPressDetectorTests.swift; sourceTree = "<group>"; };
+		F8B00078B615F5B81D2544BF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/RunningApps.storyboard; sourceTree = "<group>"; };
+		FAB0D8353FEDD0F05C49258F /* MoverImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoverImageView.swift; sourceTree = "<group>"; };
+		FB9D8FFE90440F972E516D76 /* RunningAppsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunningAppsViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFrameworksBuildPhase section */
-		3FCD169E1D79793600C57B22 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		F10C00400000000000000001 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				F10C00020000000000000001 /* XCTest.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXFrameworksBuildPhase section */
-
 /* Begin PBXGroup section */
-		3F4ABD13201941820075B178 /* Models */ = {
+		11E13118D969D3E380C9D536 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				3F2FA4041D7A1F87003E2AD8 /* AppManager.swift */,
-				F10A00080000000000000001 /* AppSettings.swift */,
-				F10B00020000000000000001 /* KeyboardModePolicy.swift */,
-				F10B00040000000000000001 /* KeyboardShortcut.swift */,
-				F10B00060000000000000001 /* PreferenceMigration.swift */,
-				F10B00080000000000000001 /* RuleRegistry.swift */,
-				3F8F93BC1EEAF1EB00FCE91F /* RuleValueTransformer.swift */,
-				3FC44EF91D7F169A0065D433 /* Enums.swift */,
-				3FC44EFB1D7F16CB0065D433 /* Items.swift */,
-				F10B000A0000000000000001 /* UserNotificationEnablement.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		3F4ABD15201941C80075B178 /* Controllers */ = {
-			isa = PBXGroup;
-			children = (
-				F10A00060000000000000001 /* LaunchAtLoginController.swift */,
-				3F2FA3FE1D79D094003E2AD8 /* StatusMenuController.swift */,
-				3F7C349B1ED5EBAA0020C538 /* BehaviorController.swift */,
-				3FE2A5F41E5650ED0011E544 /* MenuItemsController.swift */,
-				3F4C5CAC20194334006CC84A /* WindowControllers */,
-				3F4C5CAE20194394006CC84A /* ViewControllers */,
-			);
-			path = Controllers;
-			sourceTree = "<group>";
-		};
-		3F4C5CAC20194334006CC84A /* WindowControllers */ = {
-			isa = PBXGroup;
-			children = (
-				3F5F57572016249E002AF4C1 /* RunningAppWindowController.swift */,
-				3FE7E0E81D7CC01B00DC754D /* RulesEditorWindowController.swift */,
-				3F7291F12028BC6B005C9B70 /* PreferencesWindowController.swift */,
-				3FE7E0E11D7CBE1700DC754D /* AboutWindowController.swift */,
-			);
-			path = WindowControllers;
-			sourceTree = "<group>";
-		};
-		3F4C5CAE20194394006CC84A /* ViewControllers */ = {
-			isa = PBXGroup;
-			children = (
-				3FF2410A1EDB4E0000E524CD /* SwitchMethodViewController.swift */,
-				3F2FA4021D7A059F003E2AD8 /* CurrentAppViewController.swift */,
-				3F2FA4001D79D66D003E2AD8 /* DefaultModeViewController.swift */,
-				3F8879921FBF5F2A005C28E6 /* PreferencesTabViewController.swift */,
-				3F0A2A2F2014BA11009F9610 /* RunningAppsViewController.swift */,
-				3F4ABD0F20193B8D0075B178 /* RulesEditorViewController.swift */,
-				3F6D52CB2069667300517E57 /* AboutViewController.swift */,
-				3F2CAE69246038E30046D711 /* UserNotificationEnablementViewController.swift */,
-			);
-			path = ViewControllers;
-			sourceTree = "<group>";
-		};
-		3F4C5CAF201943F4006CC84A /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				3F8F93BA1EEAC9B900FCE91F /* RuleCellView.swift */,
-				3F697A0B1F88D47C007BA558 /* MoverEffectView.swift */,
-				3F6D52CD20696E2100517E57 /* PoppingLinkButton.swift */,
-				3F15629B23FE892A00CD0773 /* MoverImageView.swift */,
-				3F9EDD29245C7BAF0047D1AC /* MenuItemView.swift */,
-				3F2CAE6B246438590046D711 /* LinkButton.swift */,
-				3F266BA0246489D70005395F /* MultilinesCheckBoxLabel.swift */,
-				F10A00020000000000000001 /* HotkeyRecorderButton.swift */,
-				F10A00040000000000000001 /* MediaModeIcon.swift */,
-				F10D00020000000000000001 /* GlassSegmentedControl.swift */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		3F4C5CB02019441D006CC84A /* Misc */ = {
-			isa = PBXGroup;
-			children = (
-				3FD0AFA523C62CD400DC9533 /* FKeyManager.swift */,
-				F1ABCD010000000000000001 /* FnKeyPressDetector.swift */,
-				3F2571F31FDBD43500020194 /* TableViewContentAnimator.swift */,
-				3FCD16A41D79793600C57B22 /* AppDelegate.swift */,
-				3FD0AFA723C8759A00DC9533 /* AppErrorManager.swift */,
-				3F244070245D73180061960A /* UserNotificationHelper.swift */,
-			);
-			path = Misc;
-			sourceTree = "<group>";
-		};
-		3F4C5CB12019444B006CC84A /* Protocols */ = {
-			isa = PBXGroup;
-			children = (
-				3F84FE80200E655E00871275 /* StoryboardInstantiableProtocol.swift */,
-				3FE213281D89A6940023FAC2 /* NotificationHelpers.swift */,
-			);
-			path = Protocols;
-			sourceTree = "<group>";
-		};
-		3F4C5CB22019449B006CC84A /* Extensions */ = {
-			isa = PBXGroup;
-			children = (
-				3F8879901FBF41EC005C28E6 /* NSStoryboardNamesExtension.swift */,
-				3FE784DC2052F591007F6200 /* NSViewExtension.swift */,
-				3F16ECDE23EC459F008BC89A /* ResultExtension.swift */,
-			);
-			path = Extensions;
-			sourceTree = "<group>";
-		};
-		3F7291EC2025BD1E005C9B70 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				F10C00010000000000000001 /* XCTest.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		3FCD16981D79793600C57B22 = {
-			isa = PBXGroup;
-			children = (
-				3FCD16A31D79793600C57B22 /* Fluor */,
-				F10C00040000000000000001 /* FluorTests */,
-				3F7291EC2025BD1E005C9B70 /* Frameworks */,
-				3FCD16A21D79793600C57B22 /* Products */,
-			);
-			sourceTree = "<group>";
-		};
-		3FCD16A21D79793600C57B22 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				3FCD16A11D79793600C57B22 /* Fluor.app */,
-				F10C00030000000000000001 /* FluorTests.xctest */,
+				73313B28F10177E04580FE41 /* Fluor.app */,
+				87BEAB1CB3C356ADAA3D6D24 /* FluorTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		3FCD16A31D79793600C57B22 /* Fluor */ = {
+		6274F61482E9C19DE5F60D0E /* Fluor */ = {
 			isa = PBXGroup;
 			children = (
-				3F3CFB4322131B5E00002089 /* Fluor.entitlements */,
-				F10A00090000000000000001 /* AppIcon.icon */,
-				3F4C5CB22019449B006CC84A /* Extensions */,
-				3F4C5CB12019444B006CC84A /* Protocols */,
-				3F4ABD13201941820075B178 /* Models */,
-				3F4C5CAF201943F4006CC84A /* Views */,
-				3F4ABD15201941C80075B178 /* Controllers */,
-				3FE7E0E71D7CBEC700DC754D /* XIBs */,
-				3F4C5CB02019441D006CC84A /* Misc */,
-				3FCD16A61D79793600C57B22 /* Assets.xcassets */,
-				3FE7B6CB245DC6180027DB39 /* Localizable.strings */,
-				3FCD16AB1D79793600C57B22 /* Info.plist */,
-				3FE784E02053D455007F6200 /* README.md */,
+				96A642EE668434083808BEDC /* AppIcon.icon */,
+				BDCFD774919B0389E41411EE /* Assets.xcassets */,
+				22423ED1A151DA7CB27C9F76 /* Localizable.strings */,
+				32475B06706A6E158866146F /* Localizable.strings */,
+				CFE48A133C0D4B5DCB8AB3D4 /* Localizable.strings */,
+				6775B2AE7309872B27DC993C /* About.storyboard */,
+				8E62AA5F4B48E115C314EB9D /* Controllers */,
+				AF3D71F041C6BC22429D3816 /* Extensions */,
+				AA34A352331255C0FB5566DB /* Main.xib */,
+				184AEFCB1CA47AF69E78D2A1 /* MainMenu.xib */,
+				95C95345A00619F442FB3AE2 /* Misc */,
+				9692FC29DD1ADFB8F12C04A8 /* Models */,
+				7839A88BF444C020E96F8988 /* Preferences.storyboard */,
+				7B832D3F5D60709EEBC6AF2F /* Protocols */,
+				347A34A90A886ECA99E93877 /* RulesEditor.storyboard */,
+				259E23D0F7368753010E1BE5 /* RunningApps.storyboard */,
+				6817D9E9380436DB7FDB6659 /* Views */,
 			);
 			path = Fluor;
 			sourceTree = "<group>";
 		};
-		3FE7E0E71D7CBEC700DC754D /* XIBs */ = {
+		6817D9E9380436DB7FDB6659 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				3F883E74240050A600E2A7D7 /* Main.xib */,
-				3FCD16A81D79793600C57B22 /* MainMenu.xib */,
-				3F0A2A312014BA2D009F9610 /* RunningApps.storyboard */,
-				3F4ABD0C201937B30075B178 /* RulesEditor.storyboard */,
-				3F820C432219B63F00004813 /* Preferences.storyboard */,
-				3F6D52C82069659800517E57 /* About.storyboard */,
+				D1CF262140820A32B0B2B68B /* GlassSegmentedControl.swift */,
+				0D69B31E68BF872CE07AD418 /* HotkeyRecorderButton.swift */,
+				D9E1DE6658BF8AFCBE1149C3 /* LinkButton.swift */,
+				8A366EEAACE8CFF06A737FDF /* MediaModeIcon.swift */,
+				D04E0E4F48244557D8D4FE95 /* MenuItemView.swift */,
+				EB8A038070D5672CD9EB2883 /* MoverEffectView.swift */,
+				FAB0D8353FEDD0F05C49258F /* MoverImageView.swift */,
+				D2B34ED7CF095A4DE7AAFEC3 /* MultilinesCheckBoxLabel.swift */,
+				A3C7A67F47A461D0D3E72D8D /* PoppingLinkButton.swift */,
+				7AC9F575C36C100F3A66B2FF /* RuleCellView.swift */,
 			);
-			name = XIBs;
+			path = Views;
 			sourceTree = "<group>";
 		};
-		F10C00040000000000000001 /* FluorTests */ = {
+		6925E3D2970EA3DC94452597 = {
 			isa = PBXGroup;
 			children = (
-				F10C00100000000000000001 /* AppSettingsTests.swift */,
-				F10C00110000000000000001 /* FKeyModeCoordinatorTests.swift */,
-				F10C00120000000000000001 /* KeyboardModePolicyTests.swift */,
-				F10C00130000000000000001 /* KeyboardShortcutTests.swift */,
-				F10C00140000000000000001 /* PreferenceMigrationTests.swift */,
-				F10C00150000000000000001 /* RuleRegistryTests.swift */,
-				F10C00160000000000000001 /* UserNotificationEnablementTests.swift */,
-				F10C00170000000000000001 /* MenuBarItemHidingModeTests.swift */,
-				F1ABCD040000000000000001 /* FnKeyPressDetectorTests.swift */,
-				F1ABCD060000000000000001 /* NotificationPayloadTests.swift */,
+				6274F61482E9C19DE5F60D0E /* Fluor */,
+				878A0F4858A40050CB81F85A /* FluorTests */,
+				11E13118D969D3E380C9D536 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7B832D3F5D60709EEBC6AF2F /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				AED451E3A48AEB42A0C3FB4F /* NotificationHelpers.swift */,
+				DBA22F3E8EE2FA481A942E27 /* StoryboardInstantiableProtocol.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		878A0F4858A40050CB81F85A /* FluorTests */ = {
+			isa = PBXGroup;
+			children = (
+				45135A0C50BF2D9F708B8C7C /* AppSettingsTests.swift */,
+				4CFF4B126C4FE7C697D250ED /* FKeyModeCoordinatorTests.swift */,
+				F40C1450006DCCFD381C10D2 /* FnKeyPressDetectorTests.swift */,
+				75198314551029679200845B /* KeyboardModePolicyTests.swift */,
+				A4D57151BEEA6A2309496199 /* KeyboardShortcutTests.swift */,
+				98A7A43BD2E1562A79AA2F2F /* MenuBarItemHidingModeTests.swift */,
+				C190BD1FFC1ABA2A458E7102 /* NotificationPayloadTests.swift */,
+				804D850E2DE7811C3B52F79D /* PreferenceMigrationTests.swift */,
+				93CC1A1645DBE72CC39C9457 /* RuleRegistryTests.swift */,
+				4F84576FD6A65A6BEABCB1C9 /* UserNotificationEnablementTests.swift */,
 			);
 			path = FluorTests;
+			sourceTree = "<group>";
+		};
+		8E62AA5F4B48E115C314EB9D /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				A3452780D69C75ED6ABD3BE5 /* BehaviorController.swift */,
+				E96E2C824C99811B93AA4A12 /* LaunchAtLoginController.swift */,
+				016C68EBAC9E1A82CCEC60F4 /* MenuItemsController.swift */,
+				6E7113A3141C85D7262BC99B /* StatusMenuController.swift */,
+				93EBE39929E10ACD3DDEF1F4 /* ViewControllers */,
+				DE19A8E330C28D05F593F1DA /* WindowControllers */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		93EBE39929E10ACD3DDEF1F4 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				C55B76CB09B246EC293B7DA8 /* AboutViewController.swift */,
+				443D44A33A54D5CD1B42BBA7 /* CurrentAppViewController.swift */,
+				ED5311CF87AFDF9A16A3EED9 /* DefaultModeViewController.swift */,
+				32F4064E7982B78324B87A57 /* PreferencesTabViewController.swift */,
+				C74F835C97FC8F7E60715295 /* RulesEditorViewController.swift */,
+				FB9D8FFE90440F972E516D76 /* RunningAppsViewController.swift */,
+				D9CEF3BD1988F1087CB41C2D /* SwitchMethodViewController.swift */,
+				4CC0CEF43E98BD97BA747326 /* UserNotificationEnablementViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		95C95345A00619F442FB3AE2 /* Misc */ = {
+			isa = PBXGroup;
+			children = (
+				8E0AC106693E04701F9A0E39 /* AppDelegate.swift */,
+				DDA5F5059966F8513175F8D8 /* AppErrorManager.swift */,
+				63C17642BECA8FF3BB07DD41 /* FKeyManager.swift */,
+				ABDBB5071AF68DD26A07AE5C /* FnKeyPressDetector.swift */,
+				02E814FCDC0D6F614006FF0E /* TableViewContentAnimator.swift */,
+				CD5E74DB9C02635A7D56A20C /* UserNotificationHelper.swift */,
+			);
+			path = Misc;
+			sourceTree = "<group>";
+		};
+		9692FC29DD1ADFB8F12C04A8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BA5669E04567CFF0139C1DB1 /* AppManager.swift */,
+				E36E25F4FFB93041BA688208 /* AppSettings.swift */,
+				A5C1D203A276C5E7A3975851 /* Enums.swift */,
+				6A7B2F2C9E9BCC24E5721CB3 /* Items.swift */,
+				DC5F748044D7CF1F00150DB6 /* KeyboardModePolicy.swift */,
+				7CE126DFE7683D6031B7A699 /* KeyboardShortcut.swift */,
+				CE813550B2406C80978DAAB4 /* PreferenceMigration.swift */,
+				044A7C3E57A22982B7207F11 /* RuleRegistry.swift */,
+				8FC7EBE8039F21EA66C5FF9B /* RuleValueTransformer.swift */,
+				92574AF985E0893CE356A4C0 /* UserNotificationEnablement.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AF3D71F041C6BC22429D3816 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				9720F995AFF472B337E8B33C /* NSStoryboardNamesExtension.swift */,
+				4BC2F2DC9A03F04B8BC8A9EB /* NSViewExtension.swift */,
+				68457DDBBA997DEA7369C17C /* ResultExtension.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		DE19A8E330C28D05F593F1DA /* WindowControllers */ = {
+			isa = PBXGroup;
+			children = (
+				5A4757329C492EBD22C7CCBE /* AboutWindowController.swift */,
+				290675A1A3419A0A2AC3EDC7 /* PreferencesWindowController.swift */,
+				8A2947289B3520E9E8776B50 /* RulesEditorWindowController.swift */,
+				CF50B928A8C706C7BB52DFA2 /* RunningAppWindowController.swift */,
+			);
+			path = WindowControllers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		3FCD16A01D79793600C57B22 /* Fluor */ = {
+		08FD4351B73282C0D0B3B1A8 /* Fluor */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 3FCD16AE1D79793600C57B22 /* Build configuration list for PBXNativeTarget "Fluor" */;
+			buildConfigurationList = 5773BA706BFCFE26A4ADA263 /* Build configuration list for PBXNativeTarget "Fluor" */;
 			buildPhases = (
-				3FCD169D1D79793600C57B22 /* Sources */,
-				3FCD169E1D79793600C57B22 /* Frameworks */,
-				3FCD169F1D79793600C57B22 /* Resources */,
+				0AECAB1F192846DAE0BC158D /* Sources */,
+				4AD805FA33EFF90A71A2296A /* Resources */,
 			);
 			buildRules = (
 			);
@@ -397,16 +390,14 @@
 			packageProductDependencies = (
 			);
 			productName = Fluor;
-			productReference = 3FCD16A11D79793600C57B22 /* Fluor.app */;
+			productReference = 73313B28F10177E04580FE41 /* Fluor.app */;
 			productType = "com.apple.product-type.application";
 		};
-		F10C00500000000000000001 /* FluorTests */ = {
+		C667C1AD4E1FAA8B2FADAFDE /* FluorTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F10C00600000000000000001 /* Build configuration list for PBXNativeTarget "FluorTests" */;
+			buildConfigurationList = D52E1D92E9CD31625FAE2B21 /* Build configuration list for PBXNativeTarget "FluorTests" */;
 			buildPhases = (
-				F10C00410000000000000001 /* Sources */,
-				F10C00400000000000000001 /* Frameworks */,
-				F10C00420000000000000001 /* Resources */,
+				A7FB220BD0D8D9DE95434C97 /* Sources */,
 			);
 			buildRules = (
 			);
@@ -416,254 +407,307 @@
 			packageProductDependencies = (
 			);
 			productName = FluorTests;
-			productReference = F10C00030000000000000001 /* FluorTests.xctest */;
+			productReference = 87BEAB1CB3C356ADAA3D6D24 /* FluorTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		3FCD16991D79793600C57B22 /* Project object */ = {
+		122CAFDC3800EAB9A45F5280 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 0800;
-				LastUpgradeCheck = 0930;
-				ORGANIZATIONNAME = Pyrolyse;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					3FCD16A01D79793600C57B22 = {
-						CreatedOnToolsVersion = 8.0;
-						LastSwiftMigration = 1130;
-						ProvisioningStyle = Automatic;
-						SystemCapabilities = {
-							com.apple.HardenedRuntime = {
-								enabled = 1;
-							};
-							com.apple.Sandbox = {
-								enabled = 0;
-							};
-						};
-					};
-					F10C00500000000000000001 = {
-						CreatedOnToolsVersion = 26.0;
+					08FD4351B73282C0D0B3B1A8 = {
+						ProvisioningStyle = Manual;
 					};
 				};
 			};
-			buildConfigurationList = 3FCD169C1D79793600C57B22 /* Build configuration list for PBXProject "Fluor" */;
-			compatibilityVersion = "Xcode 8.0";
+			buildConfigurationList = BF5BF8CAE6A96EA877DC4F1F /* Build configuration list for PBXProject "Fluor" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
 				fr,
 				"zh-Hans",
 			);
-			mainGroup = 3FCD16981D79793600C57B22;
-			packageReferences = (
-			);
-			productRefGroup = 3FCD16A21D79793600C57B22 /* Products */;
+			mainGroup = 6925E3D2970EA3DC94452597;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 11E13118D969D3E380C9D536 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				3FCD16A01D79793600C57B22 /* Fluor */,
-				F10C00500000000000000001 /* FluorTests */,
+				08FD4351B73282C0D0B3B1A8 /* Fluor */,
+				C667C1AD4E1FAA8B2FADAFDE /* FluorTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		3FCD169F1D79793600C57B22 /* Resources */ = {
+		4AD805FA33EFF90A71A2296A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F10A000A0000000000000001 /* AppIcon.icon in Resources */,
-				3FCD16A71D79793600C57B22 /* Assets.xcassets in Resources */,
-				3FE784E12053D455007F6200 /* README.md in Resources */,
-				3FE7B6C9245DC6180027DB39 /* Localizable.strings in Resources */,
-				3F0A2A332014BA2D009F9610 /* RunningApps.storyboard in Resources */,
-				3F820C412219B63F00004813 /* Preferences.storyboard in Resources */,
-				3F883E76240050A600E2A7D7 /* Main.xib in Resources */,
-				3F6D52CA2069659800517E57 /* About.storyboard in Resources */,
-				3F4ABD0E201937B30075B178 /* RulesEditor.storyboard in Resources */,
-				3FCD16AA1D79793600C57B22 /* MainMenu.xib in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		F10C00420000000000000001 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				7BD74D0BAAE2C8AD621DFE0B /* About.storyboard in Resources */,
+				9B3CC417974B50F3F3F5A72E /* AppIcon.icon in Resources */,
+				33341A68F2764B77BA18A6D1 /* Assets.xcassets in Resources */,
+				4B474C82A6159AA78A394D58 /* Localizable.strings in Resources */,
+				16EC3BE6F11B32FCE712CF50 /* Localizable.strings in Resources */,
+				269A1B1CF699E874F855DE08 /* Localizable.strings in Resources */,
+				2BE8F4A42E8256A436A2FBEE /* Main.xib in Resources */,
+				2D4CBA31120206896603A73B /* MainMenu.xib in Resources */,
+				D64F90EF1B46EA7FAEF41CEF /* Preferences.storyboard in Resources */,
+				3458B5362CED674DA7347CCB /* RulesEditor.storyboard in Resources */,
+				FE9C497A86DE22DEFAD3F9B5 /* RunningApps.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
-
 /* Begin PBXSourcesBuildPhase section */
-		3FCD169D1D79793600C57B22 /* Sources */ = {
+		0AECAB1F192846DAE0BC158D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F10B00010000000000000001 /* KeyboardModePolicy.swift in Sources */,
-				F10B00030000000000000001 /* KeyboardShortcut.swift in Sources */,
-				F10B00050000000000000001 /* PreferenceMigration.swift in Sources */,
-				F10B00070000000000000001 /* RuleRegistry.swift in Sources */,
-				F10B00090000000000000001 /* UserNotificationEnablement.swift in Sources */,
-				3F2571F41FDBD43500020194 /* TableViewContentAnimator.swift in Sources */,
-				3F7C349C1ED5EBAA0020C538 /* BehaviorController.swift in Sources */,
-				3F2CAE6C246438590046D711 /* LinkButton.swift in Sources */,
-				3F697A0C1F88D47C007BA558 /* MoverEffectView.swift in Sources */,
-				3F6D52CC2069667300517E57 /* AboutViewController.swift in Sources */,
-				3F244071245D73180061960A /* UserNotificationHelper.swift in Sources */,
-				3F0A2A302014BA11009F9610 /* RunningAppsViewController.swift in Sources */,
-				3FD0AFA823C8759A00DC9533 /* AppErrorManager.swift in Sources */,
-				3F2CAE6A246038E30046D711 /* UserNotificationEnablementViewController.swift in Sources */,
-				3F2FA4031D7A059F003E2AD8 /* CurrentAppViewController.swift in Sources */,
-				3F8879911FBF41EC005C28E6 /* NSStoryboardNamesExtension.swift in Sources */,
-				3FC44EFC1D7F16CB0065D433 /* Items.swift in Sources */,
-				3F2FA3FF1D79D094003E2AD8 /* StatusMenuController.swift in Sources */,
-				3FE784DD2052F591007F6200 /* NSViewExtension.swift in Sources */,
-				3F266BA1246489D70005395F /* MultilinesCheckBoxLabel.swift in Sources */,
-				F10D00010000000000000001 /* GlassSegmentedControl.swift in Sources */,
-				F10A00010000000000000001 /* HotkeyRecorderButton.swift in Sources */,
-				F10A00030000000000000001 /* MediaModeIcon.swift in Sources */,
-				3F84FE81200E655E00871275 /* StoryboardInstantiableProtocol.swift in Sources */,
-				F10A00070000000000000001 /* AppSettings.swift in Sources */,
-				3FE2A5F51E5650ED0011E544 /* MenuItemsController.swift in Sources */,
-				3F4ABD1020193B8D0075B178 /* RulesEditorViewController.swift in Sources */,
-				3FCD16A51D79793600C57B22 /* AppDelegate.swift in Sources */,
-				3F2FA4011D79D66D003E2AD8 /* DefaultModeViewController.swift in Sources */,
-				3F8F93BD1EEAF1EB00FCE91F /* RuleValueTransformer.swift in Sources */,
-				3F5F57582016249E002AF4C1 /* RunningAppWindowController.swift in Sources */,
-				3FD0AFA623C62CD400DC9533 /* FKeyManager.swift in Sources */,
-				F1ABCD020000000000000001 /* FnKeyPressDetector.swift in Sources */,
-				3F8F93BB1EEAC9B900FCE91F /* RuleCellView.swift in Sources */,
-				3F16ECDF23EC459F008BC89A /* ResultExtension.swift in Sources */,
-				3FE213291D89A6940023FAC2 /* NotificationHelpers.swift in Sources */,
-				3FF2410B1EDB4E0000E524CD /* SwitchMethodViewController.swift in Sources */,
-				3FE7E0EA1D7CC01B00DC754D /* RulesEditorWindowController.swift in Sources */,
-				3F9EDD2A245C7BAF0047D1AC /* MenuItemView.swift in Sources */,
-				3F7291F22028BC6B005C9B70 /* PreferencesWindowController.swift in Sources */,
-				3FE7E0E31D7CBE1700DC754D /* AboutWindowController.swift in Sources */,
-				3F15629C23FE892A00CD0773 /* MoverImageView.swift in Sources */,
-				F10A00050000000000000001 /* LaunchAtLoginController.swift in Sources */,
-				3F8879931FBF5F2A005C28E6 /* PreferencesTabViewController.swift in Sources */,
-				3F2FA4051D7A1F87003E2AD8 /* AppManager.swift in Sources */,
-				3F6D52CE20696E2100517E57 /* PoppingLinkButton.swift in Sources */,
-				3FC44EFA1D7F169A0065D433 /* Enums.swift in Sources */,
+				61795823E7D5482D56D0C089 /* AboutViewController.swift in Sources */,
+				955359DAF2BE54992A58D480 /* AboutWindowController.swift in Sources */,
+				69831949C225D4C429039A52 /* AppDelegate.swift in Sources */,
+				DFFE3F2CF19CCCA5DA69A521 /* AppErrorManager.swift in Sources */,
+				7CC782E7719A72AFC5C4E6D4 /* AppManager.swift in Sources */,
+				314F968ADE6F1BAED468924B /* AppSettings.swift in Sources */,
+				5BC66B2FDE43992B82718DA9 /* BehaviorController.swift in Sources */,
+				A7F73373574EC266FDC9FABC /* CurrentAppViewController.swift in Sources */,
+				C9C0479B27B77AB98DEB2819 /* DefaultModeViewController.swift in Sources */,
+				AD79F7B3F7B2C6F0AB7D8D4E /* Enums.swift in Sources */,
+				44F6B0327E8F70BA3364706A /* FKeyManager.swift in Sources */,
+				7FE5458D4DE2750878D26E72 /* FnKeyPressDetector.swift in Sources */,
+				5719C6DDD02F29C3C5A1B1C2 /* GlassSegmentedControl.swift in Sources */,
+				55B52202C3720E3F5E172C90 /* HotkeyRecorderButton.swift in Sources */,
+				952D39DC2A8CD635F63F5F34 /* Items.swift in Sources */,
+				5B809527E908A75A5AAF51EA /* KeyboardModePolicy.swift in Sources */,
+				F79FC91D4561427EAA56D0CA /* KeyboardShortcut.swift in Sources */,
+				823217D1F8397DAEBC0C5FCE /* LaunchAtLoginController.swift in Sources */,
+				224C7E87E2CDE127A9C9F5EB /* LinkButton.swift in Sources */,
+				F0D704430574E97BF191F904 /* MediaModeIcon.swift in Sources */,
+				5FECDC35FB1F64CAA138F815 /* MenuItemView.swift in Sources */,
+				C1AD61A55479F863E6E69ACE /* MenuItemsController.swift in Sources */,
+				DCF1B75E2FCCEA44145054A8 /* MoverEffectView.swift in Sources */,
+				37C110688C0CDDCD4AF353B6 /* MoverImageView.swift in Sources */,
+				3345CD5AA73B5AFA788DBAFD /* MultilinesCheckBoxLabel.swift in Sources */,
+				D95362CC82D21AE041C0C25E /* NSStoryboardNamesExtension.swift in Sources */,
+				CD133AA4A36B97FAAF2654B2 /* NSViewExtension.swift in Sources */,
+				01D9E81658654379F88816AF /* NotificationHelpers.swift in Sources */,
+				0627CDEF49C2CB6B5E04A431 /* PoppingLinkButton.swift in Sources */,
+				0F46924EC60FDC99AB47821E /* PreferenceMigration.swift in Sources */,
+				D91A9A4CFD9A0F12A4E3A2EF /* PreferencesTabViewController.swift in Sources */,
+				F4CB1E2CDCA10611FF0F7C84 /* PreferencesWindowController.swift in Sources */,
+				B728E51A5AEBAD3E1EA675C0 /* ResultExtension.swift in Sources */,
+				8AD2F5FC067EB9A82950C934 /* RuleCellView.swift in Sources */,
+				D40D37772C7C1BE262AA4FC7 /* RuleRegistry.swift in Sources */,
+				FAB607C8E805133B114E7207 /* RuleValueTransformer.swift in Sources */,
+				28A66B9CB166BEEC45191798 /* RulesEditorViewController.swift in Sources */,
+				E7ADA633FE62529FF4CEC1AF /* RulesEditorWindowController.swift in Sources */,
+				DB475392AE32F744B0D668DB /* RunningAppWindowController.swift in Sources */,
+				39E08519C38D3FD523684EC3 /* RunningAppsViewController.swift in Sources */,
+				AD6319A9A374B44C82A27D43 /* StatusMenuController.swift in Sources */,
+				15D687A7D60025FC55985D9E /* StoryboardInstantiableProtocol.swift in Sources */,
+				A1DC0514247756BDDF6191DE /* SwitchMethodViewController.swift in Sources */,
+				73B4BCDBE841CA725D8A7ECB /* TableViewContentAnimator.swift in Sources */,
+				969708FE0A95EFE28B123971 /* UserNotificationEnablement.swift in Sources */,
+				19B74D07F1FEB55F23C5B4D5 /* UserNotificationEnablementViewController.swift in Sources */,
+				4AB7B24270871F3E50D099A0 /* UserNotificationHelper.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F10C00410000000000000001 /* Sources */ = {
+		A7FB220BD0D8D9DE95434C97 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F10C00200000000000000001 /* AppSettingsTests.swift in Sources */,
-				F10C00210000000000000001 /* FKeyModeCoordinatorTests.swift in Sources */,
-				F10C00220000000000000001 /* KeyboardModePolicyTests.swift in Sources */,
-				F10C00230000000000000001 /* KeyboardShortcutTests.swift in Sources */,
-				F10C00240000000000000001 /* PreferenceMigrationTests.swift in Sources */,
-				F10C00250000000000000001 /* RuleRegistryTests.swift in Sources */,
-				F10C00260000000000000001 /* UserNotificationEnablementTests.swift in Sources */,
-				F10C00270000000000000001 /* MenuBarItemHidingModeTests.swift in Sources */,
-				F10C00300000000000000001 /* AppSettings.swift in Sources */,
-				F10C00310000000000000001 /* Enums.swift in Sources */,
-				F10C00320000000000000001 /* KeyboardModePolicy.swift in Sources */,
-				F10C00330000000000000001 /* KeyboardShortcut.swift in Sources */,
-				F10C00340000000000000001 /* PreferenceMigration.swift in Sources */,
-				F10C00350000000000000001 /* RuleRegistry.swift in Sources */,
-				F10C00360000000000000001 /* UserNotificationEnablement.swift in Sources */,
-				F10C00370000000000000001 /* FKeyManager.swift in Sources */,
-				F10C00380000000000000001 /* NotificationHelpers.swift in Sources */,
-				F1ABCD030000000000000001 /* FnKeyPressDetector.swift in Sources */,
-				F1ABCD050000000000000001 /* FnKeyPressDetectorTests.swift in Sources */,
-				F1ABCD070000000000000001 /* NotificationPayloadTests.swift in Sources */,
+				C16BC08D8F583B81C89032B8 /* AboutViewController.swift in Sources */,
+				BDF5D9D6FAFFBC3BB595539E /* AboutWindowController.swift in Sources */,
+				F104D74338EB0E2AF095627F /* AppDelegate.swift in Sources */,
+				C0C4F7900112F6B2A7C6A7FE /* AppErrorManager.swift in Sources */,
+				88B92DE8034FA4011478C73F /* AppManager.swift in Sources */,
+				C4F268E86053319855AE7CD5 /* AppSettings.swift in Sources */,
+				60361358AFF7F3DE546F1C23 /* AppSettingsTests.swift in Sources */,
+				5E30D82659632450E5E1FEB0 /* BehaviorController.swift in Sources */,
+				79CE9706653CFEEF45E09DDB /* CurrentAppViewController.swift in Sources */,
+				A5A18D522E6A8E6F12F0F24D /* DefaultModeViewController.swift in Sources */,
+				D0B6E50DC86FA1FF2305AD1D /* Enums.swift in Sources */,
+				0397F3A38CC7A1AF5F3EDA4B /* FKeyManager.swift in Sources */,
+				E5CB0E7B96E24C12FCCF1F6F /* FKeyModeCoordinatorTests.swift in Sources */,
+				767997AFD9C9BFCD098291EB /* FnKeyPressDetector.swift in Sources */,
+				6482268727CCA3E11BAB7A72 /* FnKeyPressDetectorTests.swift in Sources */,
+				0774DD9F7311673BBC0FF2A6 /* GlassSegmentedControl.swift in Sources */,
+				0CC44BAA2E96B03365A233BE /* HotkeyRecorderButton.swift in Sources */,
+				5A98F0FF80BB1EDCE15A3C4A /* Items.swift in Sources */,
+				A3315050DB72B4BCAE9A41B8 /* KeyboardModePolicy.swift in Sources */,
+				1F0E2F4100B5205A7E857DBB /* KeyboardModePolicyTests.swift in Sources */,
+				CDD84429C70C5372B1E58634 /* KeyboardShortcut.swift in Sources */,
+				8CD7981FFB848DC1AFDF4929 /* KeyboardShortcutTests.swift in Sources */,
+				40DEEFE183E1BE8D9F7D9844 /* LaunchAtLoginController.swift in Sources */,
+				703D2128DF70C8A97684E819 /* LinkButton.swift in Sources */,
+				AE6F63DDA84934807B182C60 /* MediaModeIcon.swift in Sources */,
+				2ACDD69515BC2A518F38C844 /* MenuBarItemHidingModeTests.swift in Sources */,
+				04B5D3292E41D26C9F87ED14 /* MenuItemView.swift in Sources */,
+				8374FC5A8509CC2FF7B9F14E /* MenuItemsController.swift in Sources */,
+				9FF516873B47EB669B6CE412 /* MoverEffectView.swift in Sources */,
+				BCFBB65CB3292785C21E355A /* MoverImageView.swift in Sources */,
+				FCE91B7EDF922F830C8C3483 /* MultilinesCheckBoxLabel.swift in Sources */,
+				0EAFA2F86D6E343D311ECE99 /* NSStoryboardNamesExtension.swift in Sources */,
+				55A10F174332AF0F55043AE5 /* NSViewExtension.swift in Sources */,
+				4FD5D55BB82A5023081BD5C3 /* NotificationHelpers.swift in Sources */,
+				AE389E00CABA4943510FB33F /* NotificationPayloadTests.swift in Sources */,
+				F2D44E3F7854F31079CFE2DF /* PoppingLinkButton.swift in Sources */,
+				02DC4F1B95ECC19A8A1B63FD /* PreferenceMigration.swift in Sources */,
+				221E61FFB46B3E095C3FCE87 /* PreferenceMigrationTests.swift in Sources */,
+				0B5D612459AE3177D333F753 /* PreferencesTabViewController.swift in Sources */,
+				71AAC1C8A1EDEC136DA94D1B /* PreferencesWindowController.swift in Sources */,
+				D01629E1FD89C35516E52604 /* ResultExtension.swift in Sources */,
+				EB5DE908E87081B4B80BB147 /* RuleCellView.swift in Sources */,
+				7A02D865F39DBADAA1CBEC6F /* RuleRegistry.swift in Sources */,
+				273D87DE2BDB147774833116 /* RuleRegistryTests.swift in Sources */,
+				8389E9BA67458FDA6AC0B915 /* RuleValueTransformer.swift in Sources */,
+				65326DE905C9E5F34999B95F /* RulesEditorViewController.swift in Sources */,
+				8AAD16A5B9605A28C6DD8B83 /* RulesEditorWindowController.swift in Sources */,
+				D7233E2D243D0EB1A217A568 /* RunningAppWindowController.swift in Sources */,
+				B45DD710B6540E74BC91E404 /* RunningAppsViewController.swift in Sources */,
+				A92145045B96477458F30343 /* StatusMenuController.swift in Sources */,
+				D5ED8EA9938703DE5DBC3F7A /* StoryboardInstantiableProtocol.swift in Sources */,
+				7A7F3A18EE71A0653699FDF9 /* SwitchMethodViewController.swift in Sources */,
+				55DC563CAA6497E31BBF3FF7 /* TableViewContentAnimator.swift in Sources */,
+				E613B10EC53FDF21CBE7CAE4 /* UserNotificationEnablement.swift in Sources */,
+				DC4D1B6AC70F629E5C6E68FF /* UserNotificationEnablementTests.swift in Sources */,
+				4326FC7E8DB88C56E02B702B /* UserNotificationEnablementViewController.swift in Sources */,
+				07B99E4DA8C831A47BAA188A /* UserNotificationHelper.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
-		3F0A2A312014BA2D009F9610 /* RunningApps.storyboard */ = {
+		184AEFCB1CA47AF69E78D2A1 /* MainMenu.xib */ = {
 			isa = PBXVariantGroup;
 			children = (
-				3F0A2A322014BA2D009F9610 /* Base */,
-				3F820C472219B6D300004813 /* fr */,
-				3DF3612424C206AD00231BF5 /* zh-Hans */,
-			);
-			name = RunningApps.storyboard;
-			sourceTree = "<group>";
-		};
-		3F4ABD0C201937B30075B178 /* RulesEditor.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				3F4ABD0D201937B30075B178 /* Base */,
-				3FE38EA42219EF410019B889 /* fr */,
-				3DF3612524C206AD00231BF5 /* zh-Hans */,
-			);
-			name = RulesEditor.storyboard;
-			sourceTree = "<group>";
-		};
-		3F6D52C82069659800517E57 /* About.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				3F6D52C92069659800517E57 /* Base */,
-				3F820C4A2219B6D400004813 /* fr */,
-				3DF3612724C206AD00231BF5 /* zh-Hans */,
-			);
-			name = About.storyboard;
-			sourceTree = "<group>";
-		};
-		3F820C432219B63F00004813 /* Preferences.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				3F820C422219B63F00004813 /* Base */,
-				3FE38EA22219EBBC0019B889 /* fr */,
-				3DF3612624C206AD00231BF5 /* zh-Hans */,
-			);
-			name = Preferences.storyboard;
-			sourceTree = "<group>";
-		};
-		3F883E74240050A600E2A7D7 /* Main.xib */ = {
-			isa = PBXVariantGroup;
-			children = (
-				3F883E75240050A600E2A7D7 /* Base */,
-			);
-			name = Main.xib;
-			sourceTree = "<group>";
-		};
-		3FCD16A81D79793600C57B22 /* MainMenu.xib */ = {
-			isa = PBXVariantGroup;
-			children = (
-				3FCD16A91D79793600C57B22 /* Base */,
-				3FE38EA02219E9B60019B889 /* fr */,
-				3DF3612324C206AD00231BF5 /* zh-Hans */,
+				6F5038E8010BABA22DA8F0DD /* Base */,
+				4713B7874A273A94A6C1B0A7 /* fr */,
+				B61853D56A89AE9941AD1286 /* zh-Hans */,
 			);
 			name = MainMenu.xib;
 			sourceTree = "<group>";
 		};
-		3FE7B6CB245DC6180027DB39 /* Localizable.strings */ = {
+		259E23D0F7368753010E1BE5 /* RunningApps.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
-				3FE7B6CA245DC6180027DB39 /* en */,
-				3FE7B6CC245DC61D0027DB39 /* fr */,
-				3DF3612824C206AD00231BF5 /* zh-Hans */,
+				F8B00078B615F5B81D2544BF /* Base */,
+				43E5766CCDBFF1EAF68C7413 /* fr */,
+				5E712F8AF51AC976669F40E1 /* zh-Hans */,
 			);
-			name = Localizable.strings;
+			name = RunningApps.storyboard;
+			sourceTree = "<group>";
+		};
+		347A34A90A886ECA99E93877 /* RulesEditor.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				EBF6EBA84779A1DDE045432A /* Base */,
+				8F51BD5FCCDD33E50A477D21 /* fr */,
+				C30D70661592E8F33FA7C0F4 /* zh-Hans */,
+			);
+			name = RulesEditor.storyboard;
+			sourceTree = "<group>";
+		};
+		6775B2AE7309872B27DC993C /* About.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C53C56B8D17FA5D63FBF5AD0 /* Base */,
+				50391B360BDF69E9A937A4E9 /* fr */,
+				72DA6CAD68BBEF5E73775D05 /* zh-Hans */,
+			);
+			name = About.storyboard;
+			sourceTree = "<group>";
+		};
+		7839A88BF444C020E96F8988 /* Preferences.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D151FF7CA2D36A9D4A0620DA /* Base */,
+				1AD0B01CF987D495FE4B7A59 /* fr */,
+				24D6AF62388D83DF866F5C46 /* zh-Hans */,
+			);
+			name = Preferences.storyboard;
+			sourceTree = "<group>";
+		};
+		AA34A352331255C0FB5566DB /* Main.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				57C2EDE04EEDDAF75D2631C3 /* Base */,
+			);
+			name = Main.xib;
 			sourceTree = "<group>";
 		};
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		3FCD16AC1D79793600C57B22 /* Debug */ = {
+		00C7064A14D22B8279E7F2A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Fluor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zm.fluor.tests;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1942F053833861217C447D40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Fluor/Fluor.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2700;
+				ENABLE_HARDENED_RUNTIME = YES;
+				EXTRACT_APP_INTENTS_METADATA = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Fluor",
+				);
+				INFOPLIST_FILE = Fluor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.7.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zm.fluor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = macosx;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		440C2B05A27201549C5520DC /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
 				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
 				CLANG_WARN_BOOL_CONVERSION = YES;
 				CLANG_WARN_COMMA = YES;
@@ -679,10 +723,120 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_SUSPICIOUS_MOVES = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		52B0B8E19618CE512766199E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Fluor/Fluor.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2700;
+				ENABLE_HARDENED_RUNTIME = YES;
+				EXTRACT_APP_INTENTS_METADATA = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Fluor",
+				);
+				INFOPLIST_FILE = Fluor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.7.0;
+				OTHER_SWIFT_FLAGS = "-DRELEASE";
+				PRODUCT_BUNDLE_IDENTIFIER = com.zm.fluor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		7CBEB98EAA4CFF6A68A07CF2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Fluor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zm.fluor.tests;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Release;
+		};
+		A648CC9FED74B7C1859DCBBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "-";
@@ -698,220 +852,58 @@
 					"DEBUG=1",
 					"$(inherited)",
 				);
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
 				GCC_WARN_UNDECLARED_SELECTOR = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
+				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
 				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
-			};
-			name = Debug;
-		};
-		3FCD16AD1D79793600C57B22 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_SUSPICIOUS_MOVES = YES;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "-";
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu99;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				SDKROOT = macosx;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
-				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
-			};
-			name = Release;
-		};
-		3FCD16AF1D79793600C57B22 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_ENTITLEMENTS = Fluor/Fluor.entitlements;
-				CODE_SIGN_IDENTITY = "-";
-				CODE_SIGN_STYLE = Manual;
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 2700;
-				ENABLE_HARDENED_RUNTIME = YES;
-				EXTRACT_APP_INTENTS_METADATA = NO;
-				FRAMEWORK_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/Fluor",
-				);
-				INFOPLIST_FILE = Fluor/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 2.7.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.zm.fluor;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
-				SWIFT_VERSION = 5.0;
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = Debug;
-		};
-		3FCD16B01D79793600C57B22 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_ENTITLEMENTS = Fluor/Fluor.entitlements;
-				CODE_SIGN_IDENTITY = "-";
-				CODE_SIGN_STYLE = Manual;
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 2700;
-				ENABLE_HARDENED_RUNTIME = YES;
-				EXTRACT_APP_INTENTS_METADATA = NO;
-				FRAMEWORK_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/Fluor",
-				);
-				INFOPLIST_FILE = Fluor/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 2.7.0;
-				OTHER_SWIFT_FLAGS = "-DRELEASE";
-				PRODUCT_BUNDLE_IDENTIFIER = com.zm.fluor;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
-				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
-				SWIFT_VERSION = 5.0;
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = Release;
-		};
-		F10C00610000000000000001 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_IDENTITY = "-";
-				CODE_SIGN_STYLE = Manual;
-				ENABLE_TESTABILITY = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@loader_path/../Frameworks",
-				);
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.zm.fluor.tests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
 				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
-		};
-		F10C00620000000000000001 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_IDENTITY = "-";
-				CODE_SIGN_STYLE = Manual;
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@loader_path/../Frameworks",
-				);
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.zm.fluor.tests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		3FCD169C1D79793600C57B22 /* Build configuration list for PBXProject "Fluor" */ = {
+		5773BA706BFCFE26A4ADA263 /* Build configuration list for PBXNativeTarget "Fluor" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				3FCD16AC1D79793600C57B22 /* Debug */,
-				3FCD16AD1D79793600C57B22 /* Release */,
+				1942F053833861217C447D40 /* Debug */,
+				52B0B8E19618CE512766199E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		3FCD16AE1D79793600C57B22 /* Build configuration list for PBXNativeTarget "Fluor" */ = {
+		BF5BF8CAE6A96EA877DC4F1F /* Build configuration list for PBXProject "Fluor" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				3FCD16AF1D79793600C57B22 /* Debug */,
-				3FCD16B01D79793600C57B22 /* Release */,
+				A648CC9FED74B7C1859DCBBA /* Debug */,
+				440C2B05A27201549C5520DC /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		F10C00600000000000000001 /* Build configuration list for PBXNativeTarget "FluorTests" */ = {
+		D52E1D92E9CD31625FAE2B21 /* Build configuration list for PBXNativeTarget "FluorTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F10C00610000000000000001 /* Debug */,
-				F10C00620000000000000001 /* Release */,
+				00C7064A14D22B8279E7F2A0 /* Debug */,
+				7CBEB98EAA4CFF6A68A07CF2 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
-
 	};
-	rootObject = 3FCD16991D79793600C57B22 /* Project object */;
+	rootObject = 122CAFDC3800EAB9A45F5280 /* Project object */;
 }

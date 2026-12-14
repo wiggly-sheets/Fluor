@@ -4,6 +4,7 @@
 
 ### Changed
 
+- The Xcode project is generated from `project.yml` with XcodeGen; `make project` refreshes it.
 - The media keys glyph is the globe symbol used in the menu bar icon.
 - The About window uses a system font for the app name and evenly sized buttons.
 - Settings labels and their controls line up in one column, and the shortcut is cleared with a labelled button.

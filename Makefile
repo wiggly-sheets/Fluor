@@ -76,6 +76,7 @@ help:
 		'  help                 List every target (default).' \
 		'  build                Debug build of the SwiftPM package.' \
 		'  test                 Run the changelog check and the SwiftPM test suite.' \
+		'  project              Regenerate Fluor.xcodeproj from project.yml with XcodeGen.' \
 		'  verify               Check both bundles: architecture, version and signature.' \
 		'  run                  Install the bundle of this Mac into ~/Applications and launch it.' \
 		'  install              Copy the bundle of this Mac into ~/Applications.' \
@@ -120,6 +121,11 @@ help:
 
 build:
 	cd "$(ROOT)" && swift build
+
+## project — regenerate the Xcode project
+
+project:
+	cd "$(ROOT)" && xcodegen generate
 
 ## test — test suite
 

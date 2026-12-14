@@ -93,6 +93,9 @@ To build and install Fluor yourself, you need:
 - macOS 26 or later
 - Xcode 27.2 or later
 - An Apple Silicon or Intel Mac
+- [XcodeGen](https://github.com/yonaskolb/XcodeGen) when you change the project structure (`brew install xcodegen`)
+
+The Xcode project is generated from `project.yml`. The generated `Fluor.xcodeproj` is committed, so a clone opens and builds without the tool; run `make project` after editing the spec.
 
 Clone the repository, open the project, and run the **Fluor** scheme:
 
@@ -117,6 +120,7 @@ The project builds for Apple Silicon and Intel. In Xcode, select the **Fluor** s
 The repository carries a Makefile, so the same commands work in every product repository. Run `make help` for the full list.
 
 ```bash
+make project           # regenerate Fluor.xcodeproj from project.yml
 make build             # debug build of the package
 make test              # changelog check and the test suite
 make verify            # check architecture, version and signature
