@@ -116,7 +116,7 @@ The repository carries a Makefile, so the same commands work in every product re
 make build             # debug build of the package
 make test              # changelog check and the test suite
 make verify            # check architecture, version and signature
-make run               # install into ~/Applications and launch
+make run               # install into /Applications and launch
 make app               # build dist/Fluor-arm64.app and dist/Fluor-x86_64.app
 make dmg               # build both disk images under release/
 make release-artifacts # build both disk images and their verified checksums file

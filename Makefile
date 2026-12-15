@@ -9,7 +9,7 @@ BUILD_DIR   := build
 DIST_DIR    := dist
 RELEASE_DIR := release
 SPM_DIR     := .build
-INSTALL_DIR ?= $(HOME)/Applications
+INSTALL_DIR ?= /Applications
 INSTALL_APP := $(INSTALL_DIR)/$(APP_NAME).app
 
 # Root of the repository, so every target works from any directory.
@@ -70,8 +70,8 @@ help:
 		'  build                Debug build of the SwiftPM package.' \
 		'  test                 Run the changelog check and the SwiftPM test suite.' \
 		'  verify               Check both bundles: architecture, version and signature.' \
-		'  run                  Install the bundle of this Mac into ~/Applications and launch it.' \
-		'  install              Copy the bundle of this Mac into ~/Applications.' \
+		'  run                  Install the bundle of this Mac into /Applications and launch it.' \
+		'  install              Copy the bundle of this Mac into /Applications.' \
 		'  app                  Build both shipping bundles into dist/Fluor-arm64.app and' \
 		'                       dist/Fluor-x86_64.app.' \
 		'  app-arm              Build the arm64 bundle into dist/Fluor-arm64.app.' \
@@ -134,7 +134,7 @@ verify:
 	$(call check_bundle,$(DIST_APP_INTEL),x86_64)
 	@echo "Verified $(DIST_APP_ARM) and $(DIST_APP_INTEL)."
 
-## install — copy the bundle of this Mac into ~/Applications
+## install — copy the bundle of this Mac into /Applications
 
 install: app-host
 	mkdir -p "$(INSTALL_DIR)"
