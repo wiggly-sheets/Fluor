@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [2.8.2] - 2026-12-22
+
 ### Changed
 
 - The build is now Swift Package Manager only: `make app` assembles the bundle with `swift build`, ibtool and actool, and no Xcode project is checked in. Open `Package.swift` in Xcode to work on the code.
